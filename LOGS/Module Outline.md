@@ -1,16 +1,45 @@
 
-# Hardware, Network and Behaviourist AI — Module Outline
+<div align="center">
 
-**Team:** SINGAM PROMAX  
-**Project Stage:** Stage 3 — Final Submission  
-**Module Coverage:** 11 Chapters  
-**Presentation Materials:** 11 PowerPoint Presentations  
-**Total Presentation Slides:** 125  
+# 📚 MODULE OUTLINE
 
-![Stage](https://img.shields.io/badge/Stage-3-blue)
-![Chapters](https://img.shields.io/badge/Chapters-11-orange)
-![Slides](https://img.shields.io/badge/Presentation_Slides-125-purple)
-![Team](https://img.shields.io/badge/Team-SINGAM_PROMAX-red)
+## HARDWARE, NETWORK AND BEHAVIOURIST AI
+
+### 🦁 SINGAM PROMAX — Stage 3
+
+*From Computational Foundations to Intelligent Behaviour*
+
+![Chapters](https://img.shields.io/badge/Chapters-11-blue?style=for-the-badge)
+![Slides](https://img.shields.io/badge/Presentation_Slides-125-purple?style=for-the-badge)
+![Learning Blocks](https://img.shields.io/badge/Learning_Blocks-6-orange?style=for-the-badge)
+![Stage](https://img.shields.io/badge/Project-Stage_3-green?style=for-the-badge)
+
+**Understand the Hardware. Explore the Architecture. Develop the Intelligence.**
+
+[Main Repository](./README.md) ·
+[Study Guide](./Study%20Guide.md) ·
+[Video Tutorials](./LOGS/VIDEO%20TUTORIALS.md)
+
+</div>
+
+---
+
+## 📑 Table of Contents
+
+- [1. About This Module](#1-about-this-module)
+- [2. Intended Learners and Prerequisites](#2-intended-learners-and-prerequisites)
+- [3. Intended Learning Outcomes](#3-intended-learning-outcomes)
+- [4. Suggested Learning Route](#4-suggested-learning-route)
+- [5. How to Use This Module](#5-how-to-use-this-module)
+- [6. Chapter Directory](#6-chapter-directory)
+- [7. Detailed Chapter Content](#7-detailed-chapter-content)
+- [8. Presentation Coverage Summary](#8-presentation-coverage-summary)
+- [9. Development Status and Task Distribution](#9-development-status-and-task-distribution)
+- [10. Learning Outcome and Assessment Alignment](#10-learning-outcome-and-assessment-alignment)
+- [11. Key Terminology](#11-key-terminology)
+- [12. Content Coordination and Review Notes](#12-content-coordination-and-review-notes)
+- [13. Supporting Learning Materials](#13-supporting-learning-materials)
+- [14. Overall Module Summary](#14-overall-module-summary)
 
 ---
 
@@ -26,6 +55,20 @@ The module begins with the physical foundations of computing before examining pr
 
 It subsequently introduces Behaviourist AI, reinforcement learning algorithms, real-world applications and the technical and ethical challenges associated with intelligent systems.
 
+### Module Information
+
+| Resource Information | Details |
+|---|---|
+| Module title | Hardware, Network and Behaviourist AI |
+| Developed by | Team SINGAM PROMAX |
+| Project stage | Stage 3 — Final Submission |
+| Chapter coverage | Chapters 1–11 |
+| Learning blocks | 6 |
+| PowerPoint presentations | 11 |
+| Total presentation slides | 125 |
+| Target audience | University students |
+| Learning approach | Structured and independent learning |
+
 ### Module Architecture
 
 ```mermaid
@@ -37,12 +80,16 @@ flowchart TD
     E["Learning Algorithms<br/>Chapter 9"]
     F["Applications and Responsible AI<br/>Chapters 10–11"]
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
+    A --> B --> C --> D --> E --> F
     F --> G["Integrated Understanding of Intelligent Systems"]
+
+    style A fill:#2563eb,color:#fff
+    style B fill:#2563eb,color:#fff
+    style C fill:#0891b2,color:#fff
+    style D fill:#9333ea,color:#fff
+    style E fill:#9333ea,color:#fff
+    style F fill:#ea580c,color:#fff
+    style G fill:#16a34a,color:#fff
 ```
 
 ---
@@ -88,6 +135,9 @@ The chapters are organised progressively:
 - Chapter 8 provides the conceptual foundation for the algorithms in Chapter 9.
 - Chapters 10–11 apply and critically evaluate the concepts introduced in earlier chapters.
 
+> [!TIP]
+> Complete the chapters in numerical order to build a progressive understanding of the module.
+
 ---
 
 ## 3. Intended Learning Outcomes
@@ -123,17 +173,18 @@ After completing this module, learners should be able to:
 The module is divided into six progressive learning blocks.
 
 | Learning Block | Chapters | Main Focus | Suggested Study Time |
-|---|---|---|---|
+|---|:---:|---|---|
 | A — Computing Foundations | 1–2 | Hardware fundamentals, data representation and digital logic | 1.5–2 hours |
 | B — Processing Architectures | 3–4 | CPUs, GPUs, ASICs and AI accelerators | 2–2.5 hours |
 | C — Neural Networks and Efficiency | 5–6 | Neural network architectures, memory and low-power hardware | 2–2.5 hours |
 | D — Intelligent Behaviour | 7–8 | AI agents and reinforcement learning fundamentals | 1.5–2 hours |
 | E — Learning Algorithms | 9 | Q-Learning, DQN, policy gradients and behavioural cloning | 1–1.5 hours |
 | F — Applications and Responsibility | 10–11 | Real-world applications, limitations and ethical considerations | 1.5–2 hours |
-
-**Estimated total study time:** Approximately 9.5–12.5 hours, excluding additional assessment and revision time.
+| **Total** | **1–11** | **Complete module** | **9.5–12.5 hours** |
 
 These durations are recommended study allocations rather than the actual duration of the presentation recordings.
+
+Additional assessment and revision time is not included.
 
 ---
 
@@ -141,7 +192,7 @@ These durations are recommended study allocations rather than the actual duratio
 
 The module combines theoretical explanations, visual presentations, video tutorials and knowledge assessments.
 
-For each chapter, learners are encouraged to follow this sequence:
+### Recommended Approach for Each Chapter
 
 1. Read the chapter's learning objectives.
 2. Refer to the corresponding Shared Markdown.
@@ -176,42 +227,40 @@ Learners with limited study time should prioritise:
 
 ---
 
-## 6. Table of Contents
+## 6. Chapter Directory
 
-### Block A — Computing Foundations
+The eleven chapters are organised into six learning blocks.
 
-- [Chapter 1 — Introduction to Computer Hardware for AI](#chapter-1--introduction-to-computer-hardware-for-ai)
-- [Chapter 2 — Digital Logic and Computer Organisation](#chapter-2--digital-logic-and-computer-organisation)
-
-### Block B — Processing Architectures
-
-- [Chapter 3 — CPU, GPU and ASIC Architectures](#chapter-3--cpu-gpu-and-asic-architectures)
-- [Chapter 4 — AI Accelerators](#chapter-4--ai-accelerators)
-
-### Block C — Neural Networks and Hardware Efficiency
-
-- [Chapter 5 — Neural Network Architectures](#chapter-5--neural-network-architectures)
-- [Chapter 6 — Memory Hierarchy, Network-on-Chip and Low-Power Design](#chapter-6--memory-hierarchy-network-on-chip-and-low-power-design)
-
-### Block D — Intelligent Behaviour
-
-- [Chapter 7 — Introduction to Behaviorist AI](#chapter-7--introduction-to-behaviorist-ai)
-- [Chapter 8 — Fundamentals of Reinforcement Learning](#chapter-8--fundamentals-of-reinforcement-learning)
-
-### Block E — Learning Algorithms
-
-- [Chapter 9 — Reinforcement Learning Algorithms](#chapter-9--reinforcement-learning-algorithms)
-
-### Block F — Applications and Responsibility
-
-- [Chapter 10 — Applications of Behaviorist AI](#chapter-10--applications-of-behaviorist-ai)
-- [Chapter 11 — Challenges and Limitations of Behaviorist AI](#chapter-11--challenges-and-limitations-of-behaviorist-ai)
+| Chapter | Presentation Topic | Slides | Learning Block |
+|:---:|---|:---:|:---:|
+| 01 | [Introduction to Computer Hardware for AI](#chapter-1--introduction-to-computer-hardware-for-ai) | 13 | A |
+| 02 | [Digital Logic and Computer Organisation](#chapter-2--digital-logic-and-computer-organisation) | 13 | A |
+| 03 | [CPU, GPU and ASIC Architectures](#chapter-3--cpu-gpu-and-asic-architectures) | 13 | B |
+| 04 | [AI Accelerators](#chapter-4--ai-accelerators) | 12 | B |
+| 05 | [Neural Network Architectures](#chapter-5--neural-network-architectures) | 13 | C |
+| 06 | [Memory Hierarchy, Network-on-Chip and Low-Power Design](#chapter-6--memory-hierarchy-network-on-chip-and-low-power-design) | 13 | C |
+| 07 | [Introduction to Behaviorist AI](#chapter-7--introduction-to-behaviorist-ai) | 7 | D |
+| 08 | [Fundamentals of Reinforcement Learning](#chapter-8--fundamentals-of-reinforcement-learning) | 7 | D |
+| 09 | [Reinforcement Learning Algorithms](#chapter-9--reinforcement-learning-algorithms) | 11 | E |
+| 10 | [Applications of Behaviorist AI](#chapter-10--applications-of-behaviorist-ai) | 11 | F |
+| 11 | [Challenges and Limitations of Behaviorist AI](#chapter-11--challenges-and-limitations-of-behaviorist-ai) | 12 | F |
+| **Total** | **11 Chapters** | **125** | **6 Blocks** |
 
 ---
 
 ## 7. Detailed Chapter Content
 
-## BLOCK A — COMPUTING FOUNDATIONS
+The following chapter outlines are based on the Stage 3 PowerPoint presentation materials.
+
+---
+
+## 🖥️ BLOCK A — COMPUTING FOUNDATIONS
+
+**Chapter coverage:** Chapters 1–2  
+**Supporting slides:** 26  
+**Learning focus:** Hardware fundamentals, data representation and digital logic.
+
+---
 
 ### Chapter 1 — Introduction to Computer Hardware for AI
 
@@ -271,7 +320,7 @@ Learners should be able to:
 
 #### Key Takeaway
 
-Artificial intelligence relies on physical hardware. Different AI workloads require different combinations of computational performance, memory capacity, response time and energy efficiency.
+> Artificial intelligence relies on physical hardware. Different AI workloads require different combinations of computational performance, memory capacity, response time and energy efficiency.
 
 ---
 
@@ -331,21 +380,19 @@ Learners should be able to:
 - Trace an instruction from memory to its computational result.
 - Connect matrix multiplication to digital hardware operations.
 
-#### Worked Examples Presented
+#### Worked Example 1 — Binary Representation
 
-**Example 1 — Binary Representation**
+Binary `1010`:
 
-Binary 1010:
+**1 × 8 + 0 × 4 + 1 × 2 + 0 × 1 = 10**
 
-1 × 8 + 0 × 4 + 1 × 2 + 0 × 1 = 10
-
-**Example 2 — Half Adder**
+#### Worked Example 2 — Half Adder
 
 | Input A | Input B | Sum | Carry |
-|---|---|---|---|
+|:---:|:---:|:---:|:---:|
 | 1 | 1 | 0 | 1 |
 
-**Example 3 — Instruction Execution**
+#### Worked Example 3 — Instruction Execution
 
 ```mermaid
 flowchart LR
@@ -354,19 +401,25 @@ flowchart LR
     C --> D["STORE"]
 ```
 
-**Example 4 — Multiply-Accumulate**
+#### Worked Example 4 — Multiply-Accumulate
 
-Given the row [2, 4] and column [3, 5]:
+Given the row `[2, 4]` and column `[3, 5]`:
 
-2 × 3 + 4 × 5 = 26
+**2 × 3 + 4 × 5 = 26**
 
 #### Key Takeaway
 
-Complex AI computations are constructed from fundamental digital operations. Logic gates, processor instructions and repeated multiply-accumulate operations form the foundation of hardware-level computation.
+> Complex AI computations are constructed from fundamental digital operations. Logic gates, processor instructions and repeated multiply-accumulate operations form the foundation of hardware-level computation.
 
 ---
 
-## BLOCK B — PROCESSING ARCHITECTURES
+## ⚙️ BLOCK B — PROCESSING ARCHITECTURES
+
+**Chapter coverage:** Chapters 3–4  
+**Supporting slides:** 25  
+**Learning focus:** CPUs, GPUs, ASICs and specialised AI accelerators.
+
+---
 
 ### Chapter 3 — CPU, GPU and ASIC Architectures
 
@@ -439,13 +492,12 @@ flowchart LR
     B["GPU or ASIC<br/>Execute model computations"]
     C["CPU<br/>Interpret and display prediction"]
 
-    A --> B
-    B --> C
+    A --> B --> C
 ```
 
 #### Key Takeaway
 
-Different processor architectures are optimised for different workloads. Practical performance depends not only on computational capability but also on memory, software compatibility and data movement.
+> Different processor architectures are optimised for different workloads. Practical performance depends not only on computational capability but also on memory, software compatibility and data movement.
 
 ---
 
@@ -525,11 +577,17 @@ Starting with an accumulator value of zero:
 
 #### Key Takeaway
 
-AI accelerators improve computational efficiency through specialised arithmetic structures and data reuse. Their effectiveness still depends on available memory bandwidth, supported operations and compatible software.
+> AI accelerators improve computational efficiency through specialised arithmetic structures and data reuse. Their effectiveness still depends on available memory bandwidth, supported operations and compatible software.
 
 ---
 
-## BLOCK C — NEURAL NETWORKS AND HARDWARE EFFICIENCY
+## 🧠 BLOCK C — NEURAL NETWORKS AND HARDWARE EFFICIENCY
+
+**Chapter coverage:** Chapters 5–6  
+**Supporting slides:** 26  
+**Learning focus:** Neural network architectures, memory organisation and energy-efficient computing.
+
+---
 
 ### Chapter 5 — Neural Network Architectures
 
@@ -592,7 +650,7 @@ Learners should be able to:
 - Understand how Transformers use attention to process sequences.
 - Relate neural network operations to computational hardware and specialised accelerators.
 
-#### Artificial Neuron
+#### Artificial Neuron Structure
 
 The neuron combines weighted inputs and bias before applying an activation function.
 
@@ -625,7 +683,7 @@ $$z = \sum_{i=1}^{n} w_i x_i + b$$
 
 #### Key Takeaway
 
-Neural network architectures determine the mathematical operations required by an AI model, while the underlying hardware determines how efficiently these operations are executed.
+> Neural network architectures determine the mathematical operations required by an AI model, while the underlying hardware determines how efficiently these operations are executed.
 
 ---
 
@@ -704,9 +762,7 @@ flowchart TD
     C["Main Memory<br/>Active programs and data"]
     D["Storage<br/>Persistent information"]
 
-    A --> B
-    B --> C
-    C --> D
+    A --> B --> C --> D
 ```
 
 #### SRAM and DRAM Comparison
@@ -735,9 +791,7 @@ flowchart LR
     C["Local TinyML Inference"]
     D["Possible Machine Fault Detected"]
 
-    A --> B
-    B --> C
-    C --> D
+    A --> B --> C --> D
 ```
 
 #### Low-Power Design Techniques
@@ -752,11 +806,17 @@ flowchart LR
 
 #### Key Takeaway
 
-AI performance is determined not only by processing speed but also by how efficiently information moves through the system. Memory optimisation and low-power design enable intelligent applications to operate on smaller and more resource-constrained devices.
+> AI performance is determined not only by processing speed but also by how efficiently information moves through the system. Memory optimisation and low-power design enable intelligent applications to operate on smaller and more resource-constrained devices.
 
 ---
 
-## BLOCK D — INTELLIGENT BEHAVIOUR
+## 🤖 BLOCK D — INTELLIGENT BEHAVIOUR
+
+**Chapter coverage:** Chapters 7–8  
+**Supporting slides:** 14  
+**Learning focus:** Intelligent agents and reinforcement learning fundamentals.
+
+---
 
 ### Chapter 7 — Introduction to Behaviorist AI
 
@@ -804,7 +864,7 @@ flowchart LR
 
 #### Key Takeaway
 
-Behaviorist AI focuses on observable actions and how experience shapes behaviour. Intelligent agents continuously observe their environments, make decisions and perform actions to achieve objectives.
+> Behaviorist AI focuses on observable actions and how experience shapes behaviour. Intelligent agents continuously observe their environments, make decisions and perform actions to achieve objectives.
 
 ---
 
@@ -865,11 +925,17 @@ flowchart LR
 
 #### Key Takeaway
 
-Reinforcement learning enables agents to improve decision-making through interactions with their environments. The objective is to maximise cumulative rewards rather than simply obtain the largest immediate reward.
+> Reinforcement learning enables agents to improve decision-making through interactions with their environments. The objective is to maximise cumulative rewards rather than simply obtain the largest immediate reward.
 
 ---
 
-## BLOCK E — LEARNING ALGORITHMS
+## 🧩 BLOCK E — LEARNING ALGORITHMS
+
+**Chapter coverage:** Chapter 9  
+**Supporting slides:** 11  
+**Learning focus:** Reinforcement learning algorithms and behavioural cloning.
+
+---
 
 ### Chapter 9 — Reinforcement Learning Algorithms
 
@@ -940,11 +1006,17 @@ An intelligent robot may explore a new route to discover a more effective path o
 
 #### Key Takeaway
 
-Different learning algorithms solve different decision-making problems. Effective learning requires appropriate strategies, meaningful feedback and a balance between exploring new actions and using existing knowledge.
+> Different learning algorithms solve different decision-making problems. Effective learning requires appropriate strategies, meaningful feedback and a balance between exploring new actions and using existing knowledge.
 
 ---
 
-## BLOCK F — APPLICATIONS AND RESPONSIBILITY
+## 🌍 BLOCK F — APPLICATIONS AND RESPONSIBILITY
+
+**Chapter coverage:** Chapters 10–11  
+**Supporting slides:** 23  
+**Learning focus:** Real-world applications, limitations, safety and responsible AI.
+
+---
 
 ### Chapter 10 — Applications of Behaviorist AI
 
@@ -1027,10 +1099,7 @@ flowchart LR
     C["Receive Resident Feedback"]
     D["Improve Future Decisions"]
 
-    A --> B
-    B --> C
-    C --> D
-    D --> A
+    A --> B --> C --> D --> A
 ```
 
 #### Example — Assistive Robotics
@@ -1042,22 +1111,21 @@ flowchart LR
     C["Human Feedback and Corrections"]
     D["Improved Future Action"]
 
-    A --> B
-    B --> C
-    C --> D
+    A --> B --> C --> D
 ```
 
 #### Important Distinction
 
-A motion-activated light that follows a fixed programmed rule is not automatically a learning-based intelligent system.
-
-Similarly, a device that detects a fall is not necessarily using reinforcement learning.
-
-The learning method must involve appropriate training, feedback or demonstrations before it can be classified as learned behaviour.
+> [!IMPORTANT]
+> A motion-activated light that follows a fixed programmed rule is not automatically a learning-based intelligent system.
+>
+> Similarly, a device that detects a fall is not necessarily using reinforcement learning.
+>
+> The learning method must involve appropriate training, feedback or demonstrations before it can be classified as learned behaviour.
 
 #### Key Takeaway
 
-Behaviorist AI supports adaptive applications through interaction, feedback and learning. However, not every automated or sensor-based system qualifies as Behaviorist AI.
+> Behaviorist AI supports adaptive applications through interaction, feedback and learning. However, not every automated or sensor-based system qualifies as Behaviorist AI.
 
 ---
 
@@ -1165,16 +1233,16 @@ flowchart TD
 
 #### Key Takeaway
 
-Successful performance during training does not guarantee safe, reliable or fair behaviour in real-world environments.
-
-Responsible AI development requires appropriate reward design, realistic testing, privacy protection, continuous evaluation and meaningful human oversight.
+> Successful performance during training does not guarantee safe, reliable or fair behaviour in real-world environments.
+>
+> Responsible AI development requires appropriate reward design, realistic testing, privacy protection, continuous evaluation and meaningful human oversight.
 
 ---
 
 ## 8. Presentation Coverage Summary
 
 | Chapter | Presentation Topic | Slides | Main Learning Focus |
-|---|---|---:|---|
+|:---:|---|---:|---|
 | 01 | Introduction to Computer Hardware for AI | 13 | Hardware foundations and AI performance |
 | 02 | Digital Logic and Computer Organisation | 13 | Digital data, logic circuits and computation |
 | 03 | CPU, GPU and ASIC Architectures | 13 | Processing architectures and parallelism |
@@ -1187,6 +1255,19 @@ Responsible AI development requires appropriate reward design, realistic testing
 | 10 | Applications of Behaviorist AI | 11 | Practical intelligent systems |
 | 11 | Challenges and Limitations of Behaviorist AI | 12 | Safety, reliability and responsible AI |
 | **Total** | **11 Presentations** | **125** | **Integrated Module Coverage** |
+
+### Presentation Slide Distribution
+
+```mermaid
+pie showData
+    title Presentation Slides by Learning Block
+    "A — Computing Foundations" : 26
+    "B — Processing Architectures" : 25
+    "C — Neural Networks and Efficiency" : 26
+    "D — Intelligent Behaviour" : 14
+    "E — Learning Algorithms" : 11
+    "F — Applications and Responsibility" : 23
+```
 
 ---
 
@@ -1207,7 +1288,7 @@ Responsible AI development requires appropriate reward design, realistic testing
 ### Chapter Responsibility
 
 | Chapter | Topic | Owner | Presentation Status |
-|---|---|---|---|
+|:---:|---|---|---|
 | 1 | Introduction to Computer Hardware for AI | Singam | `done` |
 | 2 | Digital Logic and Computer Organisation | Sharon | `done` |
 | 3 | CPU, GPU and ASIC Architectures | Lim Qi Shean | `done` |
@@ -1220,6 +1301,10 @@ Responsible AI development requires appropriate reward design, realistic testing
 | 10 | Applications of Behaviorist AI | Lim Yun May | `done` |
 | 11 | Challenges and Limitations of Behaviorist AI | Lim Yun May | `done` |
 
+### Presentation Availability
+
+`████████████████████` **11/11 presentations available**
+
 > [!NOTE]
 > All 11 PowerPoint presentations are available. Chapters 5 and 6 require confirmation against the original module outline because their presentation topics differ from the previously documented chapter sequence.
 
@@ -1228,7 +1313,7 @@ Responsible AI development requires appropriate reward design, realistic testing
 ## 10. Learning Outcome and Assessment Alignment
 
 | Chapter | Expected Competency | Recommended Assessment |
-|---|---|---|
+|:---:|---|---|
 | 1 | Hardware literacy | Explain training, inference and hardware performance metrics |
 | 2 | Digital computational understanding | Binary calculations, logic gates and MAC exercises |
 | 3 | Processor architecture evaluation | Compare CPUs, GPUs and ASICs for different workloads |
@@ -1276,6 +1361,8 @@ Responsible AI development requires appropriate reward design, realistic testing
 
 To maintain consistency across the module, related chapters should complement rather than unnecessarily repeat one another.
 
+### Chapter Relationships
+
 | Related Chapters | Shared Concepts | Recommended Coordination |
 |---|---|---|
 | 1 and 2 | Binary information and processor operation | Chapter 1 introduces concepts; Chapter 2 explains computational mechanisms |
@@ -1291,19 +1378,21 @@ To maintain consistency across the module, related chapters should complement ra
 
 ### Final Alignment Requirements
 
-- Verify Chapter 5 against the intended module structure.
-- Verify Chapter 6 against the intended module structure.
-- Confirm whether Networks, Internet and Cybersecurity Fundamentals requires a separate presentation.
-- Confirm chapter ownership where topics have changed.
-- Ensure Shared Markdown content corresponds to the presentation materials.
-- Align the Study Guide with the final chapter sequence.
-- Verify that video tutorials correspond to their respective chapters.
-- Ensure Test Bank questions assess the intended learning outcomes.
-- Maintain consistent technical terminology throughout the repository.
+- [ ] Verify Chapter 5 against the intended module structure.
+- [ ] Verify Chapter 6 against the intended module structure.
+- [ ] Confirm whether Networks, Internet and Cybersecurity Fundamentals requires a separate presentation.
+- [ ] Confirm chapter ownership where topics have changed.
+- [ ] Ensure Shared Markdown content corresponds to the presentation materials.
+- [ ] Align the Study Guide with the final chapter sequence.
+- [ ] Verify that video tutorials correspond to their respective chapters.
+- [ ] Ensure Test Bank questions assess the intended learning outcomes.
+- [ ] Maintain consistent technical terminology throughout the repository.
 
 ---
 
 ## 13. Supporting Learning Materials
+
+The module incorporates multiple educational resources to support structured and independent learning.
 
 | Resource | Purpose |
 |---|---|
@@ -1316,15 +1405,50 @@ To maintain consistency across the module, related chapters should complement ra
 | Review Log | Peer review and content improvement |
 | Project Plan | Development planning and task coordination |
 
+### Integrated Learning Framework
+
+```mermaid
+flowchart TD
+    A[Module Outline] --> B[Shared Markdown]
+
+    B --> C[PowerPoint Presentations]
+    B --> D[Study Guide]
+
+    C --> E[Video Tutorials]
+
+    D --> F[Knowledge Reinforcement]
+    E --> F
+
+    F --> G[Test Bank]
+    G --> H[Learning Evaluation]
+
+    I[Peer Review] --> J[Continuous Improvement]
+    J --> B
+    J --> C
+    J --> D
+```
+
 ### Repository Navigation
 
-- [Main Repository](./README.md)
-- [Study Guide](./Study%20Guide.md)
-- [Video Tutorials](./LOGS/VIDEO%20TUTORIALS.md)
-- [Project Plan](./Project%20Plan.md)
-- [Review Log](./Review%20Log.md)
-- [Project Checklist](./To-do-list.md)
-- [Project and AI-use Logs](./LOGS/)
+| Resource | Access |
+|---|---|
+| Main Repository | [README.md](./README.md) |
+| Study Guide | [Study Guide.md](./Study%20Guide.md) |
+| Video Tutorials | [VIDEO TUTORIALS.md](./LOGS/VIDEO%20TUTORIALS.md) |
+| Project Plan | [Project Plan.md](./Project%20Plan.md) |
+| Review Log | [Review Log.md](./Review%20Log.md) |
+| Development Checklist | [To-do-list.md](./To-do-list.md) |
+| Project and AI-use Logs | [LOGS](./LOGS/) |
+
+<div align="center">
+
+[![Study Guide](https://img.shields.io/badge/ACCESS-STUDY_GUIDE-purple?style=for-the-badge)](./Study%20Guide.md)
+
+[![Video Tutorials](https://img.shields.io/badge/ACCESS-VIDEO_TUTORIALS-red?style=for-the-badge)](./LOGS/VIDEO%20TUTORIALS.md)
+
+[![Review Log](https://img.shields.io/badge/ACCESS-REVIEW_LOG-green?style=for-the-badge)](./Review%20Log.md)
+
+</div>
 
 ---
 
@@ -1350,13 +1474,18 @@ Together, these chapters provide an integrated learning experience that connects
 
 <div align="center">
 
-### SINGAM PROMAX
+# 🦁 SINGAM PROMAX
+
+### HARDWARE · NETWORK · BEHAVIOURIST AI
+
+![Chapters](https://img.shields.io/badge/11-Chapters-blue)
+![Slides](https://img.shields.io/badge/125-Slides-purple)
+![Learning Blocks](https://img.shields.io/badge/6-Learning_Blocks-orange)
+![Stage](https://img.shields.io/badge/Stage-3-green)
 
 **Understand the Hardware. Explore the Architecture. Develop the Intelligence.**
 
-*11 Chapters · 125 Presentation Slides · One Integrated Learning Experience*
-
-**Stage 3 — 2026**
+*Stage 3 — Final Project Submission | 2026*
 
 [Return to Main Repository](./README.md)
 
