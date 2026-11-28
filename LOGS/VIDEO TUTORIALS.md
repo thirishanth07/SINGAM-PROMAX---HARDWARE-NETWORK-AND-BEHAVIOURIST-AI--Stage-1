@@ -1,482 +1,598 @@
 
-# 🎬 VIDEO TUTORIALS
-
 <div align="center">
 
-# 🦁 SINGAM PROMAX
+# 🎬 VIDEO TUTORIALS
 
-### Hardware, Network & Behaviorist AI
+## HARDWARE, NETWORK AND BEHAVIOURIST AI
 
-**11 Chapters | 3 Learning Areas | 1 Integrated Learning Experience**
+### 🦁 SINGAM PROMAX — Stage 3
 
-*From Hardware Foundations to Intelligent Systems*
 
-![Chapters](https://img.shields.io/badge/Chapters-11-blue)
-![Hardware](https://img.shields.io/badge/Hardware-Chapters_1--5-orange)
-![Network](https://img.shields.io/badge/Network-Chapter_6-green)
-![AI](https://img.shields.io/badge/Behaviorist_AI-Chapters_7--11-purple)
-![Resource](https://img.shields.io/badge/Resource-Video_Tutorials-red)
+**Understand the Hardware. Explore the Architecture. Develop the Intelligence.**
 
 </div>
-
----
-
-## 📑 Table of Contents
-
-- [1. Introduction](#1-introduction)
-- [2. Download Video Tutorials](#2-download-video-tutorials)
-- [3. Learning Objectives](#3-learning-objectives)
-- [4. Tutorial Content Overview](#4-tutorial-content-overview)
-- [5. Chapter Coverage Summary](#5-chapter-coverage-summary)
-- [6. Integrated Learning Framework](#6-integrated-learning-framework)
-- [7. Recommended Learning Pathway](#7-recommended-learning-pathway)
-- [8. Integration with Project Resources](#8-integration-with-project-resources)
-- [9. Video Tutorial Development Process](#9-video-tutorial-development-process)
-- [10. Quality Assurance](#10-quality-assurance)
-- [11. Educational Significance](#11-educational-significance)
-- [12. Acknowledgements](#12-acknowledgements)
-- [13. Conclusion](#13-conclusion)
 
 ---
 
 ## 1. Introduction
 
-The video tutorial collection developed by Team SINGAM PROMAX serves as a supplementary educational resource for the Hardware, Network & Behaviorist AI module.
+The SINGAM PROMAX video tutorial collection serves as a supplementary audiovisual learning resource for the Hardware, Network and Behaviourist AI module.
 
-The collection is structured around 11 chapters, covering three interconnected areas of modern computing:
+The collection is organised into seven video recordings covering eleven chapters, supported by 125 PowerPoint presentation slides.
 
-- **Computer Hardware** — The physical and computational foundations of intelligent systems.
-- **Networks, Internet & Security** — The communication infrastructure that connects computing devices and protects digital information.
-- **Behaviorist AI** — Intelligent agents that interact with their environments and develop behaviours through experience, feedback and learning.
+The tutorials aim to make complex computing and artificial intelligence concepts more accessible through structured explanations, visual illustrations, technical comparisons and practical examples.
 
-The primary objective of the video tutorials is to transform complex theoretical concepts into accessible and meaningful audiovisual learning experiences.
+The learning journey begins with computer hardware foundations, progresses through specialised processing architectures, neural networks and energy-efficient computing, and concludes with Behaviourist AI, reinforcement learning, real-world applications and responsible AI development.
 
-Through structured explanations, visual materials, examples and practical applications, learners are encouraged to develop a comprehensive understanding of how modern computer systems process information, communicate and perform intelligent decision-making.
-
-The tutorials complement the Shared Markdown, Study Guide, presentation slides and Test Bank developed throughout the SINGAM PROMAX project.
+The video tutorials are intended to complement the Shared Markdown, Study Guide, presentation slides and Test Bank available within the SINGAM PROMAX project.
 
 ---
 
 ## 2. Download Video Tutorials
 
-The video tutorial collection is provided in a compressed ZIP archive to support convenient downloading, independent learning and offline access.
-
 <div align="center">
 
-### 📦 SINGAM PROMAX — Video Tutorial Collection
-REFER TO THE LEARNING THREAD
-
-| Resource Information | Details |
-| :--- | :--- |
-| Project | SINGAM PROMAX |
-| Module | Hardware, Network & Behaviorist AI |
-| Chapter Coverage | Chapters 1–11 |
-| Learning Areas | Hardware, Network and Behaviorist AI |
-| Resource Type | Educational Video Tutorials |
-| Distribution Format | ZIP Archive |
-| Learning Mode | Self-paced and Offline Learning |
-
+### 📦 Complete Video Tutorial Collection
+REFER TO LEARNING CENTER
 </div>
 
-### Download and Access Instructions
+| Resource Information | Details |
+|---|---|
+| Archive name | `SINGAMPROMAX_Stage3_FinalVideoGuide.zip` |
+| File format | ZIP archive |
+| Video format | MP4 |
+| Number of recordings | 7 |
+| Chapter coverage | Chapters 1–11 |
+| Supporting presentation slides | 125 |
+| Archive size | Approximately 250 MB |
+| Total viewing duration | Approximately 1 hour 15 minutes |
+| Learning mode | Self-paced and offline learning |
 
-1. Click the download button above.
-2. Save the ZIP archive to your device.
-3. Extract the archive using a suitable extraction application.
-4. Open the extracted video tutorial files.
-5. Select the relevant chapter.
-6. Refer to the corresponding Shared Markdown and Study Guide.
-7. Complete the relevant Test Bank questions after watching.
+### Download Instructions
+
+1. Download the complete ZIP archive using the link above.
+2. Extract the downloaded archive.
+3. Open the extracted `compressed` folder.
+4. Select the relevant MP4 video file.
+5. Refer to the corresponding presentation slides or Shared Markdown.
+6. Complete the relevant Test Bank questions after watching.
 
 > [!TIP]
-> Learners are encouraged to complete the chapters in numerical order, as the module progresses from foundational hardware concepts towards more advanced artificial intelligence topics.
+> Download and extract the complete archive before watching the tutorials. This allows the learning materials to be accessed offline without requiring a continuous Internet connection.
 
 ---
 
-## 3. Learning Objectives
+## 3. Intended Learners
 
-Upon completing the video tutorial series, learners should be able to achieve the following learning objectives.
+The video tutorial collection is designed primarily for university students interested in developing an understanding of:
 
-### Part I — Computer Hardware
+- Computer hardware and architecture
+- Artificial intelligence
+- Digital logic
+- AI accelerators
+- Neural networks
+- Embedded systems
+- Energy-efficient computing
+- Reinforcement learning
+- Robotics and intelligent systems
+- Responsible artificial intelligence
 
-- Explain the relationship between computer hardware and artificial intelligence.
-- Understand the Von Neumann bottleneck and its impact on computational performance.
-- Distinguish between AI training and inference.
-- Explain the principles of digital logic and computer organisation.
-- Compare CPU, GPU and ASIC architectures.
-- Understand the purpose of specialised AI accelerators.
-- Explain the importance of memory hierarchy and efficient data movement.
-- Recognise the significance of low-power and energy-efficient hardware.
+### Recommended Prerequisites
 
-### Part II — Networks, Internet & Security
+Learners should ideally possess basic computer literacy, elementary mathematical knowledge and logical reasoning skills.
 
-- Understand the fundamental principles of computer networking.
-- Identify common network types and networking devices.
-- Explain how the Internet enables communication between interconnected devices.
-- Understand essential Internet protocols and addressing mechanisms.
-- Identify common cybersecurity threats.
-- Recognise appropriate techniques for protecting digital information and computing systems.
+A basic understanding of vectors and matrices may be helpful when exploring hardware computations and neural network architectures.
 
-### Part III — Behaviorist AI
-
-- Explain the fundamental principles of Behaviorist AI.
-- Distinguish between behaviorism and cognitivism.
-- Understand intelligent agents and agent-environment interactions.
-- Explain the fundamentals of reinforcement learning.
-- Compare different reinforcement learning algorithms.
-- Understand behavioral cloning and learning from demonstrations.
-- Identify real-world applications of Behaviorist AI.
-- Critically evaluate its technical, practical and ethical limitations.
+Advanced programming experience is not necessary to follow the introductory conceptual explanations.
 
 ---
 
-## 4. Tutorial Content Overview
+## 4. Learning Objectives
 
-The video tutorial collection follows the 11-chapter structure of the SINGAM PROMAX Shared Markdown.
+After completing the video tutorial series, learners should be able to:
 
-The chapters are organised into three major learning areas that collectively explain the foundations, communication mechanisms and intelligent behaviours of modern computing systems.
+1. Explain how computers represent information and identify the hardware components responsible for AI computations.
 
-```mermaid
-flowchart TD
-    A["SINGAM PROMAX Video Tutorials"]
-    A --> B["Part I: Computer Hardware"]
-    A --> C["Part II: Networks, Internet & Security"]
-    A --> D["Part III: Behaviorist AI"]
+2. Describe how digital logic, processor instructions and multiply-accumulate operations support computational tasks.
 
-    B --> B1["Chapters 1–5"]
-    C --> C1["Chapter 6"]
-    D --> D1["Chapters 7–11"]
+3. Compare CPU, GPU and ASIC architectures, including serial processing, parallel processing, SIMD and SIMT execution.
 
-    B1 --> E["Integrated Computing Knowledge"]
-    C1 --> E
-    D1 --> E
-```
+4. Explain how specialised AI accelerators improve computational performance and energy efficiency.
 
----
+5. Distinguish between artificial neural networks, convolutional neural networks and Transformer architectures.
 
-## 🖥️ PART I — COMPUTER HARDWARE
+6. Explain how memory hierarchy, data movement, Network-on-Chip and low-power design influence AI performance.
 
-### Chapters 1–5
+7. Describe the principles of Behaviourist AI and agent-environment interaction.
 
-Computer hardware provides the physical foundation upon which computing and artificial intelligence systems operate.
+8. Explain how reinforcement learning uses states, actions, rewards and policies to improve decision-making.
 
-This learning area introduces the principles of computer architecture, digital computation, specialised processing technologies, memory systems and energy-efficient hardware.
+9. Compare Q-Learning, Deep Q-Networks, policy gradient methods and behavioural cloning.
+
+10. Identify practical applications of Behaviourist AI in robotics, gaming, smart homes, healthcare and driving-related systems.
+
+11. Evaluate the technical, practical and ethical limitations of Behaviourist AI.
 
 ---
 
-### Chapter 1: Introduction to Computer Hardware for AI
+## 5. Video Tutorial Directory
 
-#### Chapter Overview
+The eleven chapters are distributed across seven video recordings.
 
-This chapter introduces the fundamental relationship between computer hardware and artificial intelligence.
+| Video | Chapters | Recording Filename | Duration |
+|:---:|:---:|---|---:|
+| 01 | 1 | `CHAPTER ONE.mp4` | 11:07 |
+| 02 | 2–3 | `CHAPTER TWO & THREE.mp4` | 14:47 |
+| 03 | 4–5 | `CHAPTER FOUR & FIVE.mp4` | 15:22 |
+| 04 | 6 | `CHAPTER SIX.mp4` | 12:41 |
+| 05 | 7–8 | `CHAPTER SEVEN & EIGHT.mp4` | 05:44 |
+| 06 | 9–10 | `CHAPTER NINE & TEN.mp4` | 07:11 |
+| 07 | 11 | `CHAPTER ELEVEN.mp4` | 07:57 |
 
-It explores why traditional computing architectures face challenges when executing modern AI workloads and how specialised hardware can improve computational performance.
+**Total viewing time:** Approximately 1 hour, 14 minutes and 47 seconds.
 
-The chapter also introduces the differences between AI training and inference, together with the performance metrics used to evaluate AI hardware.
+Individual recording durations are rounded to the nearest second.
 
-#### Key Concepts
+### Tutorial Navigation
 
-- Computer hardware fundamentals
+- [Video 1 — AI Hardware Foundations](#video-1--ai-hardware-foundations)
+- [Video 2 — Digital Logic and Processor Architectures](#video-2--digital-logic-and-processor-architectures)
+- [Video 3 — AI Accelerators and Neural Networks](#video-3--ai-accelerators-and-neural-networks)
+- [Video 4 — Memory and Low-Power Computing](#video-4--memory-and-low-power-computing)
+- [Video 5 — Behaviourist AI and Reinforcement Learning](#video-5--behaviourist-ai-and-reinforcement-learning)
+- [Video 6 — Learning Algorithms and Applications](#video-6--learning-algorithms-and-applications)
+- [Video 7 — Challenges and Responsible AI](#video-7--challenges-and-responsible-ai)
+
+---
+
+## 6. Detailed Tutorial Content Overview
+
+The following chapter descriptions are based on the Stage 3 PowerPoint presentation materials.
+
+---
+
+## Video 1 — AI Hardware Foundations
+
+**Recording:** `CHAPTER ONE.mp4`  
+**Duration:** 11 minutes 7 seconds  
+**Chapter coverage:** Chapter 1  
+**Supporting slides:** 13
+
+### Chapter 1 — Introduction to Computer Hardware for AI
+
+#### Overview
+
+This chapter introduces the physical foundations of artificial intelligence and explains why intelligent computing systems depend on specialised hardware.
+
+It establishes the relationship between digital information, computer components, computational workloads and hardware performance.
+
+#### Topics Covered
+
+- Why hardware matters for artificial intelligence
+- Digital information
+  - Bits and bytes
+  - Binary representation
+  - Binary-to-decimal conversion
+- Core computer hardware
+  - Central Processing Unit (CPU)
+  - Random Access Memory (RAM)
+  - Storage
+  - Input and output devices
+  - Graphics Processing Unit (GPU)
 - Von Neumann architecture
-- Von Neumann bottleneck
-- Brain-inspired computing
-- AI training and inference
-- TOPS and FLOPS
-- TOPS/W and energy efficiency
-- Computational latency
-- AI hardware accelerators
+- Program execution
+- Traditional computing versus AI workloads
+- AI training versus inference
+- Hardware performance metrics
+  - TOPS
+  - TOPS/W
+  - Latency
+  - Computational throughput
 
-#### Expected Learning Outcomes
+#### Examples from the Presentation
 
-Learners should be able to:
+- Converting binary `1010` into decimal `10`.
+- Comparing AI training with inference.
+- Understanding energy efficiency in battery-powered AI devices.
+- Examining response time in real-time AI cameras.
+- Understanding the hardware behind voice assistants.
 
-- Explain why modern AI applications require efficient hardware.
-- Describe the Von Neumann bottleneck.
-- Distinguish between AI training and inference.
-- Interpret fundamental hardware performance metrics.
-- Identify different categories of AI processing hardware.
+#### Learning Outcome
 
-#### Practical Significance
+Learners should understand how computer hardware supports artificial intelligence and why different AI workloads require different levels of processing performance, memory capacity and energy efficiency.
 
-Understanding AI hardware provides learners with the foundation required to evaluate the computational capabilities, energy requirements and limitations of modern artificial intelligence systems.
+#### Key Takeaway
+
+> Artificial intelligence relies on physical hardware. The capabilities and limitations of hardware influence the performance of intelligent systems.
 
 ---
 
-### Chapter 2: Digital Logic & Computer Organisation
+## Video 2 — Digital Logic and Processor Architectures
 
-#### Chapter Overview
+**Recording:** `CHAPTER TWO & THREE.mp4`  
+**Duration:** 14 minutes 47 seconds  
+**Chapter coverage:** Chapters 2–3  
+**Supporting slides:** 26
 
-This chapter explores the fundamental digital mechanisms that enable computer systems to represent information, execute instructions and perform mathematical operations.
+### Chapter 2 — Digital Logic and Computer Organisation
 
-It introduces the relationship between logic circuits, processing components and computer organisation.
+#### Overview
 
-#### Key Concepts
+This chapter examines how computers represent information, perform mathematical operations and execute instructions through digital circuits.
 
-- Transistors
-- Binary representation
+It connects fundamental binary operations with the complex calculations required by artificial intelligence.
+
+#### Topics Covered
+
+- Binary number systems
+- Bits and bytes
+- Representation of different data types
+  - Numbers
+  - ASCII text
+  - Digital images
+  - Audio sampling
+  - Video frames
+- Lossless and lossy compression
 - Boolean logic
 - Logic gates
-- Combinational circuits
-- Sequential circuits
+  - AND
+  - OR
+  - NOT
+  - XOR
+- Half adders
+- Sum and carry bits
 - Arithmetic Logic Unit (ALU)
-- Registers
+- Registers and control units
 - Instruction Set Architecture (ISA)
-- Multiply-accumulate (MAC) operations
+- LOAD, ADD and STORE instructions
+- Fetch-decode-execute cycle
+- Matrix multiplication
+- Multiply-accumulate operations
 
-#### Expected Learning Outcomes
+#### Worked Example — Instruction Execution
 
-Learners should be able to:
+```mermaid
+flowchart LR
+    A["LOAD 2 and 3"] --> B["ADD"]
+    B --> C["Result: 5"]
+    C --> D["STORE"]
+```
 
-- Explain how computers represent digital information.
-- Identify fundamental logic gates and their functions.
-- Distinguish between combinational and sequential circuits.
-- Describe the functions of the ALU and registers.
-- Understand how processors execute instructions.
-- Explain the significance of multiply-accumulate operations.
+#### Worked Example — Matrix Multiplication
 
-#### Practical Significance
+Given the row `[2, 4]` and column `[3, 5]`:
 
-Digital logic forms the foundation of processors, memory systems and electronic computing devices.
+**2 × 3 + 4 × 5 = 26**
 
-Understanding these concepts enables learners to recognise how complex computational operations are implemented through fundamental digital circuits.
+This illustrates how matrix multiplication can be broken down into repeated multiply-accumulate operations.
+
+#### Learning Outcome
+
+Learners should be able to explain how digital circuits, processor components and instructions work together to perform computational operations.
+
+#### Key Takeaway
+
+> Complex AI calculations are built from fundamental digital operations.
 
 ---
 
-### Chapter 3: CPU, GPU & ASIC Architectures
+### Chapter 3 — CPU, GPU and ASIC Architectures
 
-#### Chapter Overview
+#### Overview
 
-This chapter examines the architectures and computational characteristics of CPUs, GPUs and ASICs.
+This chapter explores different processor architectures and examines how their computational characteristics influence performance.
 
-It highlights the differences between flexible general-purpose processors, parallel processing architectures and hardware designed for specialised computational tasks.
+It compares general-purpose processing, parallel computing and specialised hardware.
 
-#### Key Concepts
+#### Topics Covered
 
-- Central Processing Units (CPUs)
-- Graphics Processing Units (GPUs)
-- Application-Specific Integrated Circuits (ASICs)
 - CPU architecture
-- GPU architecture
+- Processor cores
+- Control flow
 - Serial processing
 - Parallel processing
-- SIMD processing
-- Hardware performance
-- Architectural trade-offs
+- Computational dependencies
+- GPU architecture
+- Computational throughput
+- SIMD — Single Instruction, Multiple Data
+- SIMT — Single Instruction, Multiple Threads
+- Threads and warps
+- Branch divergence
+- Application-Specific Integrated Circuits (ASICs)
+- Hardware flexibility and specialisation
+- Workload-based processor selection
+- Data transfer and synchronisation
+- Preprocessing and postprocessing
 
-#### Expected Learning Outcomes
+#### Processor Comparison
 
-Learners should be able to:
+| Processor | Main Strength | Main Consideration |
+|---|---|---|
+| CPU | Flexible general-purpose computing | Available parallelism and workload complexity |
+| GPU | High-throughput parallel computation | Memory and data transfer requirements |
+| ASIC | Efficient specialised processing | Reduced flexibility and design effort |
 
-- Explain the functions of CPUs, GPUs and ASICs.
-- Distinguish between serial and parallel processing.
-- Compare different processor architectures.
-- Understand the advantages and limitations of specialised hardware.
-- Identify appropriate hardware architectures for different workloads.
+#### Example — AI Image Recognition
 
-#### Practical Significance
+```mermaid
+flowchart LR
+    A["CPU: Prepare Image"]
+    B["GPU or ASIC: Run Model"]
+    C["CPU: Interpret Prediction"]
 
-Different processor architectures support applications ranging from personal computing and gaming to data centres, embedded systems and artificial intelligence.
+    A --> B --> C
+```
 
-Selecting suitable hardware is essential for achieving an appropriate balance between computational performance, flexibility and energy efficiency.
+#### Learning Outcome
+
+Learners should be able to compare CPU, GPU and ASIC architectures and identify suitable processing hardware for different computing workloads.
+
+#### Key Takeaway
+
+> Different processor architectures are designed for different computational requirements. No single architecture is optimal for every task.
 
 ---
 
-### Chapter 4: AI Accelerators
+## Video 3 — AI Accelerators and Neural Networks
 
-#### Chapter Overview
+**Recording:** `CHAPTER FOUR & FIVE.mp4`  
+**Duration:** 15 minutes 22 seconds  
+**Chapter coverage:** Chapters 4–5  
+**Supporting slides:** 25
 
-This chapter introduces specialised hardware accelerators designed to improve the speed and efficiency of artificial intelligence computations.
+### Chapter 4 — AI Accelerators
 
-It explores how different accelerator architectures optimise mathematical operations commonly associated with neural networks and machine learning workloads.
+#### Overview
 
-#### Key Concepts
+This chapter introduces specialised hardware designed to accelerate selected artificial intelligence operations and improve computational efficiency.
 
+It examines how hardware structures support repeated mathematical computations while reducing unnecessary data movement.
+
+#### Topics Covered
+
+- Introduction to AI accelerators
+- Arithmetic units
+- Local memory
+- Control logic
+- Multiply-accumulate (MAC) units
+- Accumulators
+- Systolic arrays
+- Processing-unit grids
+- Clock cycles
+- Data reuse
 - Neural Processing Units (NPUs)
 - Tensor Processing Units (TPUs)
 - Field-Programmable Gate Arrays (FPGAs)
-- Systolic arrays
-- Multiply-accumulate units
-- Matrix multiplication
-- Neural network acceleration
-- Reconfigurable hardware
-- Computational throughput
-- Energy-efficient AI processing
+- Tensor and matrix operations
+- Reconfigurable logic
+- Custom hardware pipelines
+- Memory bandwidth
+- Hardware and software compatibility
 
-#### Expected Learning Outcomes
+#### Accelerator Comparison
 
-Learners should be able to:
+| Technology | Primary Function |
+|---|---|
+| MAC Unit | Performs multiplication and accumulates results |
+| Systolic Array | Coordinates repeated computations across processing units |
+| NPU | Accelerates neural network computations |
+| TPU | Specialises in machine learning and tensor operations |
+| FPGA | Implements customised, reconfigurable hardware pipelines |
 
-- Explain the purpose of AI accelerators.
-- Identify different types of specialised AI processing hardware.
-- Compare NPUs, TPUs and FPGAs.
-- Understand the importance of matrix operations in AI workloads.
-- Describe how specialised architectures improve AI performance.
-- Recognise the relationship between acceleration and energy efficiency.
+#### Learning Outcome
 
-#### Practical Significance
+Learners should understand how specialised accelerators improve AI processing efficiency and recognise the factors influencing hardware selection.
 
-AI accelerators support computationally demanding applications such as image recognition, natural language processing, autonomous systems and edge intelligence.
+#### Key Takeaway
 
-Specialised hardware can reduce processing time and energy consumption when executing suitable AI workloads.
+> AI acceleration depends on specialised computation, efficient data reuse, sufficient memory bandwidth and compatible software.
 
 ---
 
-### Chapter 5: Memory & Low-Power Hardware
+### Chapter 5 — Neural Network Architectures
 
-#### Chapter Overview
+#### Overview
 
-This chapter examines the importance of memory organisation, data movement and power consumption in modern computing systems.
+This chapter introduces the mathematical and architectural foundations of neural networks.
 
-It explores how memory performance and energy-efficient hardware influence computational efficiency, particularly in resource-constrained and embedded environments.
+It explores how different neural network architectures process information and how their computational operations are mapped onto specialised hardware.
 
-#### Key Concepts
+#### Topics Covered
+
+- Introduction to neural networks
+- Input, hidden and output layers
+- Artificial neurons
+- Inputs and learned weights
+- Weighted sums and bias
+- Activation functions
+- Nonlinearity
+- Artificial Neural Networks (ANNs)
+- Fully connected layers
+- Convolutional Neural Networks (CNNs)
+- Filters and feature maps
+- Image classification
+- Weight reuse
+- Transformers
+- Tokens and attention
+- Self-attention
+- Sequence processing
+- Neural network computation
+- Mapping neural networks onto hardware
+
+#### Artificial Neuron Structure
+
+```mermaid
+flowchart LR
+    A[Inputs] --> B[Weights]
+    B --> C[Weighted Sum and Bias]
+    C --> D[Activation Function]
+    D --> E[Output]
+```
+
+#### Neural Network Comparison
+
+| Architecture | Main Strength | Example Application |
+|---|---|---|
+| ANN | General pattern learning | Predictions from sensor readings |
+| CNN | Spatial pattern recognition | Image classification |
+| Transformer | Relationships between sequence elements | Text processing |
+
+#### Examples from the Presentation
+
+- Predicting machine conditions using temperature, pressure and vibration readings.
+- Recognising image features using convolutional filters.
+- Examining relationships between words using attention.
+- Connecting neural network calculations to matrix multiplication and MAC operations.
+
+#### Learning Outcome
+
+Learners should be able to distinguish between ANN, CNN and Transformer architectures and explain their relationship with computational hardware.
+
+#### Key Takeaway
+
+> Neural network architectures determine the calculations required by an AI model, while hardware determines how efficiently those calculations are executed.
+
+---
+
+## Video 4 — Memory and Low-Power Computing
+
+**Recording:** `CHAPTER SIX.mp4`  
+**Duration:** 12 minutes 41 seconds  
+**Chapter coverage:** Chapter 6  
+**Supporting slides:** 13
+
+### Chapter 6 — Memory Hierarchy, Network-on-Chip and Low-Power Design
+
+#### Overview
+
+This chapter explores how memory organisation, data movement and energy consumption influence computational performance.
+
+It also introduces embedded computing and TinyML, demonstrating how artificial intelligence can operate within resource-constrained devices.
+
+#### Topics Covered
 
 - Memory hierarchy
-- Registers
-- Cache memory
-- Main memory
+  - Registers
+  - Cache memory
+  - Main memory
+  - Persistent storage
+- SRAM and DRAM
+- Memory speed, capacity and cost
 - Memory bandwidth
 - Memory latency
-- Data movement
+- Data movement bottlenecks
+- Energy costs of memory access
+- Data reuse
+- Local buffers
+- Tiling
+- Partial computational results
 - Network-on-Chip (NoC)
-- Low-power hardware
-- Embedded computing
+  - Links
+  - Routers
+  - Packets
+  - On-chip communication
+- Embedded systems
+- Microcontrollers
+- Sensors
 - TinyML
-- Energy-efficient AI
+- Local AI inference
+- Quantisation
+- Duty cycling
+- Low-power hardware design
 
-#### Expected Learning Outcomes
+#### Memory Hierarchy
 
-Learners should be able to:
+```mermaid
+flowchart TD
+    A["Registers"]
+    B["Cache"]
+    C["Main Memory"]
+    D["Storage"]
 
-- Explain the structure and purpose of memory hierarchy.
-- Distinguish between different levels of computer memory.
-- Understand the relationship between memory bandwidth and performance.
-- Explain why data movement consumes energy.
-- Recognise the importance of low-power hardware.
-- Understand the relevance of energy efficiency in embedded and AI systems.
+    A --> B --> C --> D
+```
 
-#### Practical Significance
+Memory levels closer to the processor are generally faster but smaller in capacity.
 
-Efficient memory management and low-power hardware are particularly important in smartphones, wearable devices, embedded systems, IoT devices and edge AI applications.
+#### SRAM and DRAM Comparison
 
-These technologies require an appropriate balance between processing capability, power consumption and operational efficiency.
+| Characteristic | SRAM | DRAM |
+|---|---|---|
+| Typical speed | Faster | Slower |
+| Refresh requirement | No periodic refresh | Requires periodic refresh |
+| Memory density | Lower | Higher |
+| Cost per bit | Higher | Lower |
+| Common application | Cache and local buffers | Main memory |
 
----
+#### Low-Power Computing Techniques
 
-## 🌐 PART II — NETWORKS, INTERNET & SECURITY
+| Technique | Purpose |
+|---|---|
+| Data reuse | Reduces repeated memory transfers |
+| Tiling | Divides large computations into smaller blocks |
+| Quantisation | Reduces numerical precision and resource requirements |
+| Duty cycling | Allows components to remain idle or asleep when unnecessary |
+| TinyML | Enables machine learning on resource-constrained devices |
 
-### Chapter 6
+#### Example — TinyML Machine Monitoring
 
-Networking technologies provide the communication infrastructure that allows computing devices to exchange information, access shared resources and operate within interconnected environments.
+```mermaid
+flowchart LR
+    A["Vibration Sensor"]
+    B["Microcontroller"]
+    C["Local AI Inference"]
+    D["Possible Fault Detected"]
 
-This learning area also introduces essential cybersecurity principles required to protect digital systems and information.
+    A --> B --> C --> D
+```
 
----
+#### Learning Outcome
 
-### Chapter 6: Networks, Internet & Security
+Learners should understand how memory organisation, efficient data movement and low-power design enable AI systems to operate efficiently.
 
-#### Chapter Overview
+#### Key Takeaway
 
-This chapter explores the fundamental principles of computer networking, Internet communication and cybersecurity.
-
-It explains how computing devices connect, exchange information through communication protocols and protect digital resources against potential security threats.
-
-The chapter encompasses three interconnected learning areas.
-
-#### Section A — Network Fundamentals
-
-**Key Concepts:**
-
-- Computer networks
-- Network types
-- Local Area Networks (LANs)
-- Wide Area Networks (WANs)
-- Network topologies
-- Routers and switches
-- Wired and wireless communication
-- Data transmission
-- Network communication
-
-#### Section B — Internet Fundamentals
-
-**Key Concepts:**
-
-- Internet architecture
-- Internet and World Wide Web
-- Internet Protocol addresses
-- Domain Name System (DNS)
-- Communication protocols
-- TCP/IP
-- HTTP and HTTPS
-- Data packets
-- Client-server communication
-
-#### Section C — Security Essentials
-
-**Key Concepts:**
-
-- Cybersecurity fundamentals
-- Confidentiality, integrity and availability
-- Malware
-- Phishing and social engineering
-- Authentication and authorisation
-- Encryption
-- Firewalls
-- Information protection
-- Responsible Internet usage
-
-#### Expected Learning Outcomes
-
-Learners should be able to:
-
-- Define computer networks.
-- Identify different network types and networking devices.
-- Explain how information is transmitted between connected devices.
-- Understand how Internet communication operates.
-- Describe the purpose of fundamental Internet protocols.
-- Recognise common cybersecurity threats.
-- Identify appropriate methods for protecting digital information.
-
-#### Practical Significance
-
-Networks and Internet technologies support modern communication, online education, cloud computing, industrial systems and interconnected intelligent devices.
-
-Cybersecurity ensures that these systems operate with appropriate protection against unauthorised access, information loss and malicious activities.
+> Faster processors alone do not guarantee better AI performance. Memory access, communication and energy efficiency are equally important considerations.
 
 ---
 
-## 🤖 PART III — BEHAVIORIST AI
+## Video 5 — Behaviourist AI and Reinforcement Learning
 
-### Chapters 7–11
+**Recording:** `CHAPTER SEVEN & EIGHT.mp4`  
+**Duration:** 5 minutes 44 seconds  
+**Chapter coverage:** Chapters 7–8  
+**Supporting slides:** 14
 
-Behaviorist Artificial Intelligence focuses on observable behaviour, environmental interaction and learning through experience.
+### Chapter 7 — Introduction to Behaviorist AI
 
-This learning area introduces intelligent agents, reinforcement learning, learning algorithms, real-world applications and the challenges associated with developing responsible intelligent systems.
+#### Overview
 
----
+This chapter introduces Behaviourist AI as an approach that focuses on observable actions and how experience influences intelligent behaviour.
 
-### Chapter 7: Introduction to Behaviorist AI
+It establishes the conceptual foundation for understanding intelligent agents and reinforcement learning.
 
-#### Chapter Overview
+#### Topics Covered
 
-This chapter introduces the behaviorist perspective of artificial intelligence.
-
-It focuses on observable actions and explains how intelligent agents interact with their environments to achieve specific objectives.
-
-The chapter also examines the differences between behaviorism and cognitivism, highlighting different perspectives on intelligent behaviour.
-
-#### Key Concepts
-
-- Behaviorist AI
-- Behaviorism
+- Introduction to Behaviorist AI
+- Behaviourism
 - Cognitivism
 - Observable behaviour
-- Intelligent agents
-- Environments
-- Observations and actions
+- Internal thinking processes
+- Artificial intelligence agents
+- Agent environments
+- Observations
+- Actions
 - Agent-environment interaction
-- Perception, decision and action
-- Learning through experience
+- Perception
+- Decision-making
+- Environmental feedback
+
+#### Behaviourism versus Cognitivism
+
+| Perspective | Primary Focus |
+|---|---|
+| Behaviourism | Observable actions and experience-driven behaviour |
+| Cognitivism | Internal processes such as memory, reasoning and planning |
 
 #### Agent-Environment Interaction
 
@@ -489,42 +605,47 @@ flowchart LR
     E --> A
 ```
 
-#### Expected Learning Outcomes
+#### Learning Outcome
 
-Learners should be able to:
+Learners should understand how intelligent agents perceive their environments, make decisions and perform actions.
 
-- Define Behaviorist AI.
-- Distinguish between behaviorism and cognitivism.
-- Identify the fundamental components of an intelligent agent.
-- Explain the agent-environment interaction loop.
-- Describe how intelligent agents perceive, decide and act.
+#### Key Takeaway
 
-#### Practical Significance
-
-Behaviorist AI provides a conceptual foundation for intelligent systems that interact with dynamic environments, including robotics, game-playing agents and adaptive computing applications.
+> Behaviourist AI emphasises observable actions and the influence of experience on intelligent behaviour.
 
 ---
 
-### Chapter 8: Fundamentals of Reinforcement Learning
+### Chapter 8 — Fundamentals of Reinforcement Learning
 
-#### Chapter Overview
+#### Overview
 
-This chapter introduces reinforcement learning, a machine learning approach in which intelligent agents improve their decision-making strategies through interactions with their environments.
+This chapter introduces reinforcement learning as a machine learning approach in which agents improve their decision-making through environmental interactions and numerical feedback.
 
-Agents receive numerical feedback based on their actions and learn to select behaviours that increase their expected cumulative rewards.
-
-#### Key Concepts
+#### Topics Covered
 
 - Reinforcement learning
+- Learning through trial and error
 - Agents and environments
-- States and observations
+- States
 - Actions
 - Rewards and penalties
 - Policies
-- Trial-and-error learning
-- Cumulative rewards
+- State transitions
 - Markov Decision Processes (MDPs)
-- Learning through feedback
+- Cumulative rewards
+- Sequential decision-making
+
+#### Reinforcement Learning Components
+
+| Component | Description |
+|---|---|
+| Agent | The system responsible for making decisions |
+| Environment | The surroundings in which the agent operates |
+| State | The current situation |
+| Action | A decision or operation performed by the agent |
+| Reward | Numerical feedback |
+| Policy | The strategy used to select actions |
+| Transition | Movement from one state to another |
 
 #### Reinforcement Learning Cycle
 
@@ -532,532 +653,551 @@ Agents receive numerical feedback based on their actions and learn to select beh
 flowchart LR
     A[Observe State] --> B[Select Action]
     B --> C[Interact with Environment]
-    C --> D[Receive Reward]
-    D --> E[Update Learning Strategy]
+    C --> D[Receive Reward and Next State]
+    D --> E[Update Strategy]
     E --> A
 ```
 
-#### Expected Learning Outcomes
+#### Learning Outcome
 
-Learners should be able to:
+Learners should understand how agents use rewards, penalties and repeated interactions to improve their decision-making strategies.
 
-- Define reinforcement learning.
-- Identify the fundamental components of reinforcement learning.
-- Explain how rewards and penalties influence behaviour.
-- Understand the purpose of an agent's policy.
-- Describe the basic principles of Markov Decision Processes.
-- Explain how agents improve their decisions through experience.
+#### Key Takeaway
 
-#### Practical Significance
-
-Reinforcement learning enables intelligent systems to develop decision-making strategies for applications such as maze navigation, game playing, robotics and resource optimisation.
+> Reinforcement learning aims to maximise cumulative rewards over time rather than simply obtain the highest immediate reward.
 
 ---
 
-### Chapter 9: Reinforcement Learning Algorithms
+## Video 6 — Learning Algorithms and Applications
 
-#### Chapter Overview
+**Recording:** `CHAPTER NINE & TEN.mp4`  
+**Duration:** 7 minutes 11 seconds  
+**Chapter coverage:** Chapters 9–10  
+**Supporting slides:** 22
 
-This chapter examines the algorithms that enable intelligent agents to improve their decision-making capabilities through experience.
+### Chapter 9 — Reinforcement Learning Algorithms
 
-It introduces different learning approaches and explores how each method contributes to the development of intelligent behaviour.
+#### Overview
 
-The chapter also compares reinforcement learning with behavioral cloning.
+This chapter examines the algorithms that enable intelligent agents to improve their decisions through experience.
 
-#### Key Concepts
+It also introduces behavioural cloning as an alternative approach based on learning from expert demonstrations.
 
+#### Topics Covered
+
+- Purpose of reinforcement learning algorithms
+- Observe, act and learn
 - Q-Learning
 - Q-values
-- Q-tables
+- Action-value estimation
+- Updating learned values
 - Deep Q-Networks (DQN)
-- Neural network-based value estimation
+- Neural network-based action estimation
 - Policy gradient methods
+- Direct policy improvement
 - Exploration versus exploitation
-- Behavioral cloning
-- Learning from expert demonstrations
+- Behavioural cloning
+- Expert demonstrations
+- Reinforcement learning versus imitation learning
+- Comparison of learning algorithms
 
 #### Learning Algorithm Comparison
 
-| Learning Approach | Fundamental Principle |
-| :--- | :--- |
-| Q-Learning | Learns the expected value of actions in different states. |
-| Deep Q-Networks | Uses neural networks to estimate action values. |
-| Policy Gradient Methods | Directly improves an agent's decision-making policy. |
-| Behavioral Cloning | Learns behaviours by imitating expert demonstrations. |
+| Learning Method | Main Principle |
+|---|---|
+| Q-Learning | Learns the expected value of actions |
+| Deep Q-Network | Uses neural networks to estimate action values |
+| Policy Gradient | Directly improves the decision-making policy |
+| Behavioural Cloning | Learns actions from expert demonstrations |
 
-#### Expected Learning Outcomes
+#### Exploration versus Exploitation
 
-Learners should be able to:
+| Exploration | Exploitation |
+|---|---|
+| Attempts unfamiliar actions | Uses previously successful actions |
+| Discovers potential improvements | Applies existing knowledge |
+| May consume additional resources | May overlook better strategies |
 
-- Explain the purpose of reinforcement learning algorithms.
-- Describe the fundamental principles of Q-Learning.
-- Understand the role of neural networks in DQN.
-- Explain how policy gradient methods improve decision-making strategies.
-- Distinguish between exploration and exploitation.
-- Compare reinforcement learning with behavioral cloning.
+#### Examples from the Presentation
 
-#### Practical Significance
+- A robot discovering an improved route through a maze.
+- A video game agent estimating action values using a neural network.
+- A robot learning to balance by improving its movement policy.
+- Learning behaviours through expert demonstrations.
 
-Different learning algorithms are suitable for different computational problems.
+#### Learning Outcome
 
-Understanding their characteristics enables learners to recognise appropriate learning approaches for simple environments, complex games, robotic systems and other intelligent applications.
+Learners should be able to compare major reinforcement learning algorithms and distinguish reward-based learning from imitation learning.
+
+#### Key Takeaway
+
+> Different learning algorithms improve decision-making in different ways. Effective learning requires a balance between discovering new strategies and applying existing knowledge.
 
 ---
 
-### Chapter 10: Applications of Behaviorist AI
+### Chapter 10 — Applications of Behaviorist AI
 
-#### Chapter Overview
+#### Overview
 
-This chapter explores the practical applications of Behaviorist AI in real-world systems.
+This chapter explores the practical applications of Behaviourist AI across robotics, gaming, adaptive environments and assistive technologies.
 
-It demonstrates how intelligent agents can improve their behaviours through environmental interactions, rewards, feedback and expert demonstrations.
+It demonstrates how experience, feedback and expert demonstrations can support adaptive behaviour.
 
-The chapter also distinguishes genuine learning-based behaviour from conventional fixed-rule automation.
+#### Topics Covered
 
-#### Key Concepts
-
-- Robotics
-- Robotic manipulation
-- Autonomous systems
+- Real-world applications of Behaviourist AI
+- Learning through environmental feedback
+- Learning through demonstrations
+- Robotics and robotic manipulation
+- Learning-based driving
 - Game-playing agents
 - Maze navigation
 - Adaptive smart homes
-- Healthcare and assistive robotics
-- Learning-based driving assistance
-- Learning through feedback
-- Learning from demonstrations
-- Learned behaviour versus fixed-rule automation
+- Healthcare assistive tasks
+- Human corrections and guidance
+- Learned behaviour
+- Fixed-rule automation
 
-#### Application Examples
+#### Application Overview
 
-| Application Area | Learning-Based Behaviour |
-| :--- | :--- |
-| Robotics | Improving movements and actions through experience or demonstrations. |
-| Gaming | Developing strategies to increase scores or improve performance. |
-| Smart Homes | Adapting environmental settings according to user feedback. |
-| Healthcare | Learning assistive tasks through demonstrations and human guidance. |
-| Driving Assistance | Developing driving-related behaviours from training experiences or expert examples. |
+| Application | Example of Learning-Based Behaviour |
+|---|---|
+| Robotics | Improving object handling through experience |
+| Gaming | Developing effective strategies through rewards |
+| Smart Homes | Adjusting settings using resident feedback |
+| Healthcare | Learning assistive movements from caregiver demonstrations |
+| Driving | Developing driving-related behaviours from expert examples |
 
-#### Expected Learning Outcomes
+#### Worked Example — Maze Learning
 
-Learners should be able to:
+| Action | Illustrative Reward |
+|---|---:|
+| Reach the exit | +20 |
+| Hit a wall | -5 |
+| Take a step | -1 |
 
-- Identify real-world applications of Behaviorist AI.
-- Explain how robots can learn through environmental interaction.
-- Describe how game-playing agents utilise rewards.
-- Recognise applications in smart homes and healthcare.
-- Explain how expert demonstrations support learning.
-- Distinguish learned behaviour from fixed-rule automation.
+The agent repeatedly attempts actions and updates its strategy according to the feedback received.
 
-#### Practical Significance
+#### Example — Adaptive Smart Home
 
-Behaviorist AI demonstrates how intelligent systems can adapt their actions in response to experience.
+```mermaid
+flowchart LR
+    A["Observe Resident Preferences"]
+    B["Adjust Lighting or Temperature"]
+    C["Receive Resident Feedback"]
+    D["Improve Future Decisions"]
 
-Its applications illustrate the potential of learning-based systems to support automation, adaptive technologies and intelligent decision-making.
+    A --> B --> C --> D --> A
+```
+
+#### Important Distinction
+
+A fixed-rule motion-activated light is not automatically a Behaviourist AI system.
+
+The learning-based component requires behaviour to be improved through experience, training, feedback or demonstrations.
+
+#### Learning Outcome
+
+Learners should be able to identify practical applications of Behaviourist AI and distinguish learned behaviour from conventional automation.
+
+#### Key Takeaway
+
+> Behaviourist AI transforms experience and feedback into useful adaptive actions.
 
 ---
 
-### Chapter 11: Challenges and Limitations of Behaviorist AI
+## Video 7 — Challenges and Responsible AI
 
-#### Chapter Overview
+**Recording:** `CHAPTER ELEVEN.mp4`  
+**Duration:** 7 minutes 57 seconds  
+**Chapter coverage:** Chapter 11  
+**Supporting slides:** 12
 
-This chapter critically examines the technical, practical and ethical challenges associated with developing and deploying Behaviorist AI systems.
+### Chapter 11 — Challenges and Limitations of Behaviorist AI
 
-Although learning-based systems can demonstrate adaptive behaviour, their effectiveness depends on appropriate training environments, reward design, computational resources and responsible implementation.
+#### Overview
 
-The chapter emphasises the importance of safety, fairness, reliability and human oversight.
+This chapter critically examines the technical, practical and ethical challenges associated with developing intelligent learning systems.
 
-#### Key Concepts
+It highlights why successful training performance does not automatically guarantee safe, fair or reliable behaviour in real-world environments.
 
+#### Topics Covered
+
+- Main challenges of Behaviourist AI
 - Reward design
 - Reward hacking
 - Unintended behaviour
-- Exploration challenges
-- Training and computational costs
+- Exploration and exploitation risks
+- Sample efficiency
+- Training costs
+- Delayed rewards
 - Generalisation limitations
-- Real-world safety
-- System reliability
-- Algorithmic bias
-- Data privacy
-- Limitations of behavioral cloning
-- Responsible AI development
+- Simulation-to-reality differences
+- Sensor noise
+- Safety in robotics
+- Rare and unexpected events
 - Human oversight
-- Testing and safeguards
+- Data bias
+- Unequal outcomes
+- Privacy and behavioural monitoring
+- Consent and data protection
+- Behavioural cloning limitations
+- Distribution shift
+- Compounding errors
+- Explainability
+- Responsible deployment
+- Testing and continuous monitoring
 
-#### Challenges and Considerations
+#### Challenges and Mitigation
 
-| Challenge | Description |
-| :--- | :--- |
-| Reward Design | Poorly designed rewards may encourage unintended behaviours. |
-| Training Costs | Learning systems may require extensive computational resources and training time. |
-| Exploration | Agents may perform inefficient or unsafe actions while exploring. |
-| Generalisation | Learned behaviours may not perform effectively in unfamiliar environments. |
-| Safety | Incorrect decisions can create risks in real-world applications. |
-| Bias | Training experiences and demonstrations may introduce unfair behaviours. |
-| Privacy | Learning systems may process sensitive information that requires protection. |
-| Behavioral Cloning | Agents may struggle in situations not represented in expert demonstrations. |
+| Challenge | Potential Problem | Responsible Approach |
+|---|---|---|
+| Reward Hacking | Maximising rewards without achieving the intended goal | Review reward design and test unintended strategies |
+| Exploration | Costly or unsafe experimental actions | Controlled testing and safety constraints |
+| Generalisation | Failure in unfamiliar environments | Test diverse and unseen conditions |
+| Robotics Safety | Physical harm or equipment damage | Safeguards and human intervention |
+| Data Bias | Unequal performance across different situations | Diverse training examples and fairness evaluation |
+| Privacy | Exposure or misuse of personal information | Data minimisation, consent and access controls |
+| Behavioural Cloning | Failure outside demonstrated situations | Evaluate unfamiliar states and recovery behaviour |
+| Explainability | Difficulty understanding learned decisions | Track and investigate unexpected actions |
 
-#### Expected Learning Outcomes
+#### Example — Reward Hacking
 
-Learners should be able to:
+An intelligent agent receives rewards for completing a maze.
 
-- Explain the challenges associated with reinforcement learning.
-- Identify problems caused by inappropriate reward design.
-- Describe limitations involving training costs and generalisation.
-- Recognise potential safety risks in real-world AI applications.
-- Evaluate ethical concerns involving privacy and algorithmic bias.
-- Explain the importance of responsible AI development.
-- Understand the role of testing, safeguards and human oversight.
+However, if the reward system allows it to repeatedly collect easy points without reaching the exit, the agent may achieve a high score without fulfilling its intended objective.
 
-#### Practical Significance
+This illustrates why reward scores alone are insufficient for evaluating intelligent systems.
 
-Understanding the limitations of Behaviorist AI is essential for developing intelligent systems that operate safely, reliably and responsibly.
-
-This chapter encourages learners to critically evaluate AI technologies rather than focusing exclusively on their capabilities and advantages.
-
----
-
-## 5. Chapter Coverage Summary
-
-The following table provides a consolidated overview of all 11 chapters covered by the video tutorial collection.
-
-| Chapter | Tutorial Title | Primary Learning Focus |
-| :---: | :--- | :--- |
-| 01 | Introduction to Computer Hardware for AI | AI hardware foundations |
-| 02 | Digital Logic & Computer Organisation | Digital computation |
-| 03 | CPU, GPU & ASIC Architectures | Processor architectures |
-| 04 | AI Accelerators | Specialised AI processing |
-| 05 | Memory & Low-Power Hardware | Memory and energy efficiency |
-| 06 | Networks, Internet & Security | Communication and cybersecurity |
-| 07 | Introduction to Behaviorist AI | Intelligent agent behaviour |
-| 08 | Fundamentals of Reinforcement Learning | Reward-based learning |
-| 09 | Reinforcement Learning Algorithms | Learning algorithms and strategies |
-| 10 | Applications of Behaviorist AI | Real-world AI applications |
-| 11 | Challenges and Limitations of Behaviorist AI | Technical limitations and ethics |
-
-### Learning Area Distribution
-
-| Learning Area | Chapter Coverage | Total Chapters |
-| :--- | :---: | :---: |
-| Computer Hardware | 1–5 | 5 |
-| Networks, Internet & Security | 6 | 1 |
-| Behaviorist AI | 7–11 | 5 |
-| **Total** | **1–11** | **11** |
-
----
-
-## 6. Integrated Learning Framework
-
-The three learning areas are interconnected components of modern intelligent computing systems.
-
-Computer hardware provides the computational foundation, networking technologies facilitate communication and Behaviorist AI enables learning-based decision-making.
+#### Responsible AI Framework
 
 ```mermaid
 flowchart TD
-    A["Computer Hardware: Chapters 1–5"]
-    B["Networks, Internet & Security: Chapter 6"]
-    C["Behaviorist AI: Chapters 7–11"]
-
-    A --> D["Computational Processing"]
-    B --> E["Communication and Data Exchange"]
-    C --> F["Intelligent Decision-Making"]
-
-    D --> G["Integrated Intelligent Systems"]
-    E --> G
-    F --> G
-
-    G --> H["Real-World Applications"]
-    G --> I["Performance and Efficiency"]
-    G --> J["Safety and Responsible AI"]
+    A[Design Learning System]
+    A --> B[Explain Decisions]
+    B --> C[Validate Performance]
+    C --> D[Test Unseen Scenarios]
+    D --> E[Implement Safety Constraints]
+    E --> F[Maintain Human Oversight]
+    F --> G[Monitor and Improve]
+    G --> C
 ```
 
-### Relationship Between Learning Areas
+#### Learning Outcome
 
-| Learning Area | Role in Intelligent Systems |
-| :--- | :--- |
-| Computer Hardware | Executes computational operations and provides processing capabilities. |
-| AI Accelerators | Improve the performance of specialised AI workloads. |
-| Memory & Low-Power Hardware | Supports efficient data access and energy-conscious computing. |
-| Networks | Enable communication between interconnected devices. |
-| Cybersecurity | Protects information and computing resources. |
-| Behaviorist AI | Enables learning-based behaviour and intelligent decision-making. |
+Learners should be able to evaluate the limitations, safety risks and ethical implications of Behaviourist AI and understand the importance of responsible development.
 
-Together, these concepts provide learners with a comprehensive understanding of how hardware, communication technologies and artificial intelligence contribute to modern intelligent systems.
+#### Key Takeaway
+
+> A high training reward does not guarantee correct, safe or fair behaviour. Intelligent systems require meaningful testing, safeguards and ongoing human oversight.
 
 ---
 
-## 7. Recommended Learning Pathway
+## 7. Chapter Coverage Summary
 
-The video tutorials are designed to support structured, independent learning.
+| Chapter | Presentation Topic | Slides | Video |
+|:---:|---|---:|:---:|
+| 01 | Introduction to Computer Hardware for AI | 13 | 1 |
+| 02 | Digital Logic and Computer Organisation | 13 | 2 |
+| 03 | CPU, GPU and ASIC Architectures | 13 | 2 |
+| 04 | AI Accelerators | 12 | 3 |
+| 05 | Neural Network Architectures | 13 | 3 |
+| 06 | Memory Hierarchy, Network-on-Chip and Low-Power Design | 13 | 4 |
+| 07 | Introduction to Behaviorist AI | 7 | 5 |
+| 08 | Fundamentals of Reinforcement Learning | 7 | 5 |
+| 09 | Reinforcement Learning Algorithms | 11 | 6 |
+| 10 | Applications of Behaviorist AI | 11 | 6 |
+| 11 | Challenges and Limitations of Behaviorist AI | 12 | 7 |
+| **Total** | **11 Chapters** | **125** | **7 Videos** |
 
-Learners are encouraged to combine audiovisual explanations with theoretical materials and knowledge assessments.
+---
+
+## 8. Recommended Learning Pathway
+
+The video tutorials follow a progressive learning sequence, beginning with computational foundations and concluding with intelligent applications and responsible AI.
 
 ```mermaid
 flowchart TD
-    A[Start Learning] --> B[Review Module Outline]
-    B --> C[Read Shared Markdown]
-    C --> D[Refer to Study Guide]
-    D --> E[Watch Video Tutorial]
-    E --> F[Review Key Concepts]
-    F --> G[Attempt Test Bank Questions]
+    A["Video 1: AI Hardware Foundations"]
+    B["Video 2: Digital Logic and Processor Architectures"]
+    C["Video 3: AI Accelerators and Neural Networks"]
+    D["Video 4: Memory and Low-Power Computing"]
+    E["Video 5: Behaviourist AI and Reinforcement Learning"]
+    F["Video 6: Learning Algorithms and Applications"]
+    G["Video 7: Challenges and Responsible AI"]
+    H["Integrated Module Understanding"]
 
-    G --> H{Understanding Achieved?}
-
-    H -->|Yes| I[Proceed to Next Chapter]
-    H -->|No| J[Review Difficult Concepts]
-
-    J --> E
-
-    I --> K{All 11 Chapters Completed?}
-
-    K -->|No| C
-    K -->|Yes| L[Complete Module Review]
+    A --> B --> C --> D --> E --> F --> G --> H
 ```
 
-### Recommended Study Method
+### Suggested Viewing Sessions
 
-| Step | Learning Activity | Purpose |
-| :---: | :--- | :--- |
-| 1 | Review the Module Outline | Understand the chapter objectives. |
-| 2 | Read the Shared Markdown | Develop theoretical understanding. |
-| 3 | Refer to the Study Guide | Consolidate fundamental concepts. |
-| 4 | Watch the Video Tutorial | Reinforce understanding through visual explanations. |
-| 5 | Review Important Concepts | Strengthen knowledge retention. |
-| 6 | Complete Test Bank Questions | Evaluate understanding. |
-| 7 | Revisit Challenging Topics | Address learning difficulties. |
-| 8 | Proceed to the Next Chapter | Continue structured learning. |
+| Session | Videos | Chapters | Approximate Viewing Time |
+|---|---|---|---:|
+| Session A — Computing Foundations | 1–2 | 1–3 | 26 minutes |
+| Session B — AI Architecture and Efficiency | 3–4 | 4–6 | 28 minutes |
+| Session C — Intelligent Behaviour | 5–6 | 7–10 | 13 minutes |
+| Session D — Responsible AI | 7 | 11 | 8 minutes |
+| **Total** | **7 videos** | **11 chapters** | **75 minutes** |
 
-> [!IMPORTANT]
-> The video tutorials are intended to complement the Shared Markdown, Study Guide and Test Bank rather than replace these educational resources.
+The viewing durations exclude independent reading, note-taking, revision and assessment activities.
 
 ---
 
-## 8. Integration with Project Resources
+## 9. How to Study with the Video Tutorials
 
-The video tutorials form part of the broader educational framework developed by Team SINGAM PROMAX.
+The video tutorials are intended to reinforce understanding rather than replace the primary learning materials.
 
-Each project resource contributes to a different aspect of the overall learning experience.
+### Before Watching
 
-| Project Resource | Purpose |
-| :--- | :--- |
-| Project Plan | Establishes project objectives, responsibilities and development milestones. |
-| Module Outline | Defines chapter structure, learning scope and intended outcomes. |
-| Shared Markdown | Provides detailed theoretical explanations and technical concepts. |
-| Presentation Slides | Communicate important concepts through visual materials. |
-| Study Guide | Supports independent learning, revision and conceptual understanding. |
-| Video Tutorials | Reinforce theoretical knowledge through audiovisual explanations. |
-| Test Bank | Evaluates learners' knowledge and understanding. |
-| Live Mini Lecture | Encourages engagement through creative educational presentations. |
-| Peer Review | Supports constructive feedback and continuous improvement. |
-| Project Logs | Document project progress and individual contributions. |
+- Review the relevant chapter's learning objectives.
+- Read the introductory Shared Markdown content.
+- Identify unfamiliar technical terms.
 
-### Resource Integration Diagram
+### During the Tutorial
+
+- Pay attention to important definitions.
+- Pause when necessary to review diagrams.
+- Record key concepts and worked examples.
+- Compare technologies and learning methods.
+- Identify concepts requiring further revision.
+
+### After Watching
+
+- Review the corresponding Study Guide.
+- Explain the main concepts in your own words.
+- Complete the relevant Test Bank questions.
+- Review incorrect answers.
+- Revisit difficult sections of the tutorial.
+
+### Learning Cycle
+
+```mermaid
+flowchart LR
+    A[Read] --> B[Watch]
+    B --> C[Understand]
+    C --> D[Practise]
+    D --> E[Assess]
+    E --> F[Reflect]
+    F --> A
+```
+
+> [!TIP]
+> Focus on understanding the relationships between concepts rather than memorising technical definitions alone.
+
+---
+
+## 10. Integration with Other Learning Resources
+
+The video tutorials form part of the integrated educational framework developed by Team SINGAM PROMAX.
+
+| Learning Resource | Purpose |
+|---|---|
+| Module Outline | Defines the learning scope and chapter sequence |
+| Shared Markdown | Provides detailed theoretical explanations |
+| PowerPoint Presentations | Present technical concepts through visual materials |
+| Video Tutorials | Reinforce understanding through audiovisual explanations |
+| Study Guide | Supports independent revision |
+| Test Bank | Evaluates learners' knowledge |
+| Live Mini Lecture | Encourages engagement through creative presentation |
+| Review Log | Documents peer review and content improvement |
+
+### Integrated Learning Framework
 
 ```mermaid
 flowchart TD
     A[Module Outline] --> B[Shared Markdown]
 
-    B --> C[Presentation Slides]
+    B --> C[PowerPoint Presentations]
     B --> D[Study Guide]
-    B --> E[Video Tutorials]
 
-    C --> F[Visual Learning]
-    D --> G[Independent Revision]
+    C --> E[Video Tutorials]
+
+    D --> F[Knowledge Reinforcement]
     E --> F
 
-    G --> H[Test Bank]
-    F --> H
+    F --> G[Test Bank]
+    G --> H[Learning Evaluation]
 
-    I[Live Mini Lecture] --> F
-
-    H --> J[Learning Assessment]
-
-    K[Peer Review] --> L[Continuous Improvement]
-
-    L --> B
-    L --> D
-    L --> E
+    I[Peer Review] --> J[Continuous Improvement]
+    J --> B
+    J --> C
+    J --> D
 ```
-
-The integration of these resources enables learners to acquire knowledge through different learning approaches, reinforce their understanding and assess their learning progress.
 
 ---
 
-## 9. Video Tutorial Development Process
+## 11. Video Tutorial Development Process
 
-The development of the video tutorial collection follows a structured workflow intended to support educational quality, technical accuracy and effective communication.
-
-### Production Workflow
+The tutorial production workflow is designed to support technical accuracy, presentation clarity and consistency with the module content.
 
 ```mermaid
 flowchart LR
-    A[Content Planning] --> B[Script Preparation]
-    B --> C[Visual Material Preparation]
-    C --> D[Video Recording]
-    D --> E[Video Editing]
-    E --> F[Quality Review]
-    F --> G[ZIP Compilation]
-    G --> H[GitHub Integration]
+    A[Research]
+    B[Content Preparation]
+    C[Slide Development]
+    D[Script Preparation]
+    E[Recording]
+    F[Editing]
+    G[Quality Review]
+    H[ZIP Compilation]
+
+    A --> B --> C --> D --> E --> F --> G --> H
 ```
 
-### Development Stages
-
-| Stage | Description |
-| :--- | :--- |
-| Content Planning | Identify the relevant chapter content, learning objectives and technical concepts. |
-| Script Preparation | Organise explanations and examples into a logical learning sequence. |
-| Visual Material Preparation | Prepare presentation slides, illustrations and supporting diagrams. |
-| Video Recording | Record educational explanations and presentations. |
-| Video Editing | Refine recorded materials to improve clarity and presentation quality. |
-| Quality Review | Evaluate the accuracy, relevance and organisation of the tutorial content. |
-| ZIP Compilation | Organise the video tutorial files into a downloadable archive. |
-| GitHub Integration | Provide learners with access to the compiled video tutorial collection. |
-
-### Development Principles
-
-The tutorial development process is guided by the following principles:
-
-- Technical accuracy
-- Clear communication
-- Logical organisation
-- Visual engagement
-- Consistency with chapter content
-- Educational relevance
-- Independent learning
-- Accessibility
-- Continuous improvement
+| Development Stage | Purpose |
+|---|---|
+| Research | Identify relevant technical concepts and learning objectives |
+| Content Preparation | Organise educational explanations and examples |
+| Slide Development | Prepare structured visual learning materials |
+| Script Preparation | Develop clear and logically sequenced explanations |
+| Recording | Produce audiovisual tutorial materials |
+| Editing | Improve presentation flow and audiovisual clarity |
+| Quality Review | Evaluate accuracy, relevance and consistency |
+| Compilation | Organise recordings into a downloadable archive |
+| Repository Integration | Provide learners with access to the video resources |
 
 ---
 
-## 10. Quality Assurance
+## 12. Development Status
 
-Quality assurance is an essential component of the video tutorial development process.
+### Video File Availability
 
-The following criteria provide a framework for evaluating the educational effectiveness, technical accuracy and accessibility of the video tutorial collection.
+| Video | Chapter Coverage | Archive Status |
+|---|---|---|
+| Video 1 | Chapter 1 | `included` |
+| Video 2 | Chapters 2–3 | `included` |
+| Video 3 | Chapters 4–5 | `included` |
+| Video 4 | Chapter 6 | `included` |
+| Video 5 | Chapters 7–8 | `included` |
+| Video 6 | Chapters 9–10 | `included` |
+| Video 7 | Chapter 11 | `included` |
+
+### Compilation Summary
+
+| Deliverable | Quantity |
+|---|---:|
+| Chapter presentations | 11 |
+| Presentation slides | 125 |
+| Compiled video recordings | 7 |
+| Downloadable archives | 1 |
+
+**Video file compilation:**
+
+`████████████████████` **7/7 recordings included**
+
+---
+
+## 13. Quality Assurance
+
+The video tutorial collection should be evaluated against the following quality criteria.
 
 | Quality Criterion | Expected Standard |
-| :--- | :--- |
-| Technical Accuracy | Information should be accurate and consistent with established technical concepts. |
-| Chapter Alignment | Each tutorial should correspond to its relevant Shared Markdown chapter. |
-| Learning Objectives | Explanations should support the intended learning outcomes. |
-| Content Organisation | Information should follow a logical and structured sequence. |
-| Explanation Clarity | Concepts should be understandable to the intended learners. |
-| Visual Quality | Slides, diagrams and illustrations should be clear and readable. |
-| Audio Quality | Narration and explanations should be audible and understandable. |
-| Educational Relevance | Content should remain relevant to the chapter scope. |
-| Accessibility | Tutorials should support independent and offline learning. |
-| Resource Compatibility | Video files should be accessible using suitable media players. |
-| Repository Integration | The download link should correctly direct learners to the tutorial archive. |
+|---|---|
+| Technical Accuracy | Explanations should be technically correct |
+| Chapter Alignment | Recordings should correspond to the intended chapters |
+| Presentation Clarity | Visual and spoken explanations should be understandable |
+| Learning Objectives | Content should support the intended learning outcomes |
+| Content Organisation | Explanations should follow a logical sequence |
+| Audio Quality | Narration should be clearly audible |
+| Visual Quality | Slides and diagrams should be readable |
+| Accessibility | Materials should support independent learning |
+| Consistency | Videos, slides and written materials should use consistent terminology |
+| File Integrity | Video files should open and play successfully |
+| Repository Accessibility | Download links should function correctly |
 
-### Chapter Verification Checklist
+### Final Verification Checklist
 
-- [ ] Chapter 1 — Introduction to Computer Hardware for AI
-- [ ] Chapter 2 — Digital Logic & Computer Organisation
-- [ ] Chapter 3 — CPU, GPU & ASIC Architectures
-- [ ] Chapter 4 — AI Accelerators
-- [ ] Chapter 5 — Memory & Low-Power Hardware
-- [ ] Chapter 6 — Networks, Internet & Security
-- [ ] Chapter 7 — Introduction to Behaviorist AI
-- [ ] Chapter 8 — Fundamentals of Reinforcement Learning
-- [ ] Chapter 9 — Reinforcement Learning Algorithms
-- [ ] Chapter 10 — Applications of Behaviorist AI
-- [ ] Chapter 11 — Challenges and Limitations of Behaviorist AI
-
-### Final Submission Checklist
-
-- [ ] All required video tutorials are included.
-- [ ] Video content corresponds to the Shared Markdown.
-- [ ] Technical explanations have been reviewed.
-- [ ] Learning objectives are appropriately addressed.
-- [ ] Audio and visual materials have been reviewed.
-- [ ] Video files are correctly organised.
-- [ ] ZIP archive can be extracted successfully.
-- [ ] Video files can be opened successfully.
-- [ ] ZIP archive has been uploaded.
-- [ ] GitHub download link functions correctly.
-- [ ] Video tutorial collection is ready for final submission.
+- [x] Seven video recordings included in the ZIP archive.
+- [x] Video filenames identify Chapters 1–11.
+- [x] Eleven supporting PowerPoint presentations available.
+- [x] Presentation slide count recorded.
+- [x] Video durations recorded.
+- [ ] Confirm video content matches the final Stage 3 presentations.
+- [ ] Confirm Chapter 5 and Chapter 6 alignment across all resources.
+- [ ] Review technical explanations.
+- [ ] Verify audio and visual quality.
+- [ ] Verify complete video playback.
+- [ ] Upload the archive to GitHub.
+- [ ] Test the final download link.
 
 ---
 
-## 11. Educational Significance
+## 14. Resource Alignment Notes
 
-The video tutorial collection enhances the educational value of the SINGAM PROMAX project by providing additional opportunities for learners to understand and revise complex technical concepts.
+The video tutorial archive was originally compiled under the Stage 2 filename.
 
-### Visual and Auditory Learning
+The chapter content overview in this document follows the Stage 3 PowerPoint presentation collection.
 
-The combination of spoken explanations and visual materials provides learners with alternative ways to engage with technical information.
+Particular attention should be given to Chapters 5 and 6 during final resource verification:
 
-### Independent Learning
+- Chapter 5 — Neural Network Architectures
+- Chapter 6 — Memory Hierarchy, Network-on-Chip and Low-Power Design
 
-Learners can access the tutorials at their convenience, revisit challenging concepts and progress according to their individual learning requirements.
-
-### Conceptual Understanding
-
-Structured explanations help learners recognise the relationships between computer hardware, networking technologies and artificial intelligence.
-
-### Knowledge Reinforcement
-
-The tutorials complement the Shared Markdown and Study Guide, allowing learners to review important concepts through different educational formats.
-
-### Practical Relevance
-
-Real-world examples help learners connect theoretical concepts with modern computing technologies and intelligent systems.
-
-### Assessment Preparation
-
-The video tutorials provide supplementary revision opportunities before learners attempt the Test Bank and other knowledge assessments.
-
-### Critical Thinking
-
-The discussion of hardware limitations, cybersecurity risks and Behaviorist AI challenges encourages learners to evaluate technological systems beyond their basic functionality.
+The final recordings, Module Outline, Shared Markdown, Study Guide and Test Bank should be checked to ensure that the chapter sequence and learning objectives remain consistent.
 
 ---
 
-## 12. Acknowledgements
+## 15. Team Contributions
 
 The video tutorial collection represents the collaborative efforts of Team SINGAM PROMAX.
 
-Special appreciation is extended to all team members who contributed to:
+| Team Member | Project Role |
+|---|---|
+| Thirishanth Veerasingam | Coordinator (CEO), Repository & Submission Lead |
+| Sharon Ang Qi Xuan | Content Lead |
+| Lim Qi Shean | CIO & Video Tutorial Lead |
+| Lim Yun May | Quality Lead |
+| Zumen Lew | Visual Design Lead |
+| Ramon Calderan | Visual Design Lead |
 
-- Research and technical content development
-- Shared Markdown preparation
-- Presentation slide development
-- Script preparation
-- Video tutorial recording
-- Video editing and compilation
-- Study Guide development
-- Assessment preparation
-- Peer review and quality assurance
-- GitHub repository management
-- Project coordination
+Special acknowledgement is extended to the team members who contributed to technical research, content preparation, presentation design, recording, editing, compilation, peer review and repository management.
 
-The development of these educational resources reflects the team's commitment to collaboration, technical understanding, effective communication and continuous improvement.
-
-Through collective effort, Team SINGAM PROMAX aims to provide learners with an informative, engaging and accessible educational experience.
+The collection reflects the team's commitment to collaborative development and meaningful technical communication.
 
 ---
 
-## 13. Conclusion
+## 16. Supporting Resources
 
-The video tutorial collection represents an important component of the SINGAM PROMAX Hardware, Network & Behaviorist AI learning initiative.
+| Resource | Access |
+|---|---|
+| Main Repository | [README.md](../README.md) |
+| Module Outline | [Module Outline.md](../Module%20Outline.md) |
+| Study Guide | [Study Guide.md](../Study%20Guide.md) |
+| Project Plan | [Project Plan.md](../Project%20Plan.md) |
+| Review Log | [Review Log.md](../Review%20Log.md) |
+| Development Checklist | [To-do-list.md](../To-do-list.md) |
+| Project and AI-use Logs | [LOGS](./) |
 
-By covering all 11 chapters, the collection establishes a progressive learning pathway from computer hardware foundations to networking technologies and intelligent learning systems.
+---
 
-Chapters 1–5 introduce the computational foundations of modern computing, including digital logic, processor architectures, AI accelerators and energy-efficient hardware.
+## 17. Conclusion
 
-Chapter 6 explores the communication infrastructure and cybersecurity principles required for interconnected computing systems.
+The SINGAM PROMAX video tutorial collection provides a structured audiovisual learning pathway across eleven chapters of computer hardware, neural network architectures, hardware efficiency and Behaviourist AI.
 
-Chapters 7–11 introduce Behaviorist AI, reinforcement learning, learning algorithms, practical applications and the challenges associated with responsible artificial intelligence development.
+Through seven recordings supported by 125 presentation slides, learners are introduced to the computational foundations of intelligent systems before progressing towards reinforcement learning, practical applications and responsible artificial intelligence.
 
-Together, these learning areas demonstrate how hardware, communication technologies and intelligent decision-making contribute to modern computing systems.
+The collection complements the Shared Markdown, Study Guide and assessment materials, allowing learners to develop theoretical understanding, reinforce important concepts and explore practical examples at their own pace.
 
-The integration of video tutorials with the Shared Markdown, Study Guide, presentation materials and Test Bank provides learners with multiple opportunities to acquire, reinforce and evaluate their knowledge.
-
-Ultimately, the project aims to transform complex technological concepts into structured and meaningful learning experiences while encouraging independent learning, critical thinking and responsible technological innovation.
+Ultimately, the video tutorial initiative aims to make complex technological concepts accessible while encouraging curiosity, independent learning, critical thinking and responsible innovation.
 
 ---
 
 <div align="center">
 
+# 🦁 SINGAM PROMAX
 
+### HARDWARE · NETWORK · BEHAVIOURIST AI
 
+![Chapters](https://img.shields.io/badge/11-Chapters-blue)
+![Videos](https://img.shields.io/badge/7-Video_Tutorials-red)
+![Slides](https://img.shields.io/badge/125-Slides-purple)
+![Duration](https://img.shields.io/badge/75-Minutes-orange)
+
+**Understand the Hardware. Explore the Architecture. Develop the Intelligence.**
+
+*Stage 3 — Final Project Submission | 2026*
+
+[Return to Main Repository](../README.md)
+
+</div>
