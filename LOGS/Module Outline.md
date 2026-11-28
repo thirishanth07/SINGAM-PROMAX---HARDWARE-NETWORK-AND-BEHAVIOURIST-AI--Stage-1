@@ -4,144 +4,38 @@
 **Team:** SINGAM PROMAX  
 **Project Stage:** Stage 3 — Final Submission  
 **Module Coverage:** 11 Chapters  
-**Development Status:** 11/11 Chapters Completed  
+**Presentation Materials:** 11 PowerPoint Presentations  
+**Total Presentation Slides:** 125  
 
-![Hardware](https://img.shields.io/badge/Hardware-5_Chapters-blue)
-![Network](https://img.shields.io/badge/Network-1_Chapter-orange)
-![AI](https://img.shields.io/badge/Behaviourist_AI-5_Chapters-purple)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+![Stage](https://img.shields.io/badge/Stage-3-blue)
+![Chapters](https://img.shields.io/badge/Chapters-11-orange)
+![Slides](https://img.shields.io/badge/Presentation_Slides-125-purple)
+![Team](https://img.shields.io/badge/Team-SINGAM_PROMAX-red)
 
 ---
 
-## 1. Module Overview
+## 1. About This Module
 
-Modern intelligent systems depend on more than artificial intelligence algorithms alone. They require hardware capable of performing computations efficiently, communication networks that enable information exchange, and learning mechanisms that allow systems to respond intelligently to their environments.
+Modern artificial intelligence depends on a combination of computational hardware, mathematical operations, efficient data movement and intelligent decision-making.
 
-This module explores these three interconnected areas through a structured sequence of 11 chapters.
+Understanding artificial intelligence therefore requires more than studying algorithms alone. It also involves understanding the physical systems that execute computations, the architectures that accelerate processing and the learning mechanisms that enable intelligent agents to adapt their behaviour.
 
-The first part establishes the computational foundations of artificial intelligence, covering digital logic, processor architectures, AI accelerators, memory systems and energy efficiency.
+The Hardware, Network and Behaviourist AI module developed by Team SINGAM PROMAX explores these relationships through 11 progressively organised chapters.
 
-The second part introduces computer networks, Internet communication and cybersecurity, explaining how interconnected computing systems exchange and protect information.
+The module begins with the physical foundations of computing before examining processor architectures, specialised AI accelerators, neural networks, memory systems and low-power computing.
 
-The final part examines Behaviourist AI, beginning with intelligent agents and progressing towards reinforcement learning, learning algorithms, practical applications and responsible AI deployment.
+It subsequently introduces Behaviourist AI, reinforcement learning algorithms, real-world applications and the technical and ethical challenges associated with intelligent systems.
 
 ### Module Architecture
 
 ```mermaid
-flowchart LR
-    A["Hardware<br/>Chapters 1–5"]
-    B["Network<br/>Chapter 6"]
-    C["Behaviourist AI<br/>Chapters 7–11"]
-
-    A --> B
-    B --> C
-
-    A --> D["Computation"]
-    B --> E["Communication"]
-    C --> F["Intelligence"]
-
-    D --> G["Integrated Intelligent Systems"]
-    E --> G
-    F --> G
-```
-
----
-
-## 2. Target Learners and Entry Requirements
-
-### Intended Audience
-
-This module is designed primarily for undergraduate students who wish to understand the foundations of computing and artificial intelligence.
-
-It is particularly relevant to learners interested in:
-
-- Computer science and engineering
-- Artificial intelligence and machine learning
-- Computer hardware and architecture
-- Networking and cybersecurity
-- Robotics and autonomous systems
-- Embedded systems and Internet of Things (IoT)
-
-### Recommended Prior Knowledge
-
-Learners should ideally possess:
-
-- Basic computer literacy.
-- Fundamental mathematical and logical reasoning skills.
-- Elementary knowledge of binary numbers.
-- Basic familiarity with programming concepts.
-- Basic understanding of vectors and matrices.
-
-Advanced programming experience or previous knowledge of artificial intelligence is not required for understanding the introductory concepts.
-
-### Learning Dependencies
-
-Although the chapters may be revisited independently, the following learning sequence is recommended:
-
-- Complete Chapters 1 and 2 before studying processor architectures in Chapter 3.
-- Understand Chapter 3 before comparing AI accelerators in Chapter 4.
-- Study Chapters 3 and 4 before exploring memory and hardware efficiency in Chapter 5.
-- Complete Chapter 7 before studying reinforcement learning in Chapter 8.
-- Understand Chapter 8 before exploring the algorithms introduced in Chapter 9.
-- Complete Chapters 7–9 before evaluating applications and limitations in Chapters 10 and 11.
-
----
-
-## 3. Intended Learning Outcomes
-
-By the end of this module, learners should be able to:
-
-1. Explain why artificial intelligence requires specialised hardware and describe the limitations of traditional computing architectures.
-
-2. Describe how binary information, logic gates, arithmetic circuits and processor instructions support computational operations.
-
-3. Compare CPU, GPU and ASIC architectures in terms of performance, flexibility and suitability for different workloads.
-
-4. Evaluate AI accelerators, including NPUs, TPUs and FPGAs, based on computational efficiency, energy consumption and application requirements.
-
-5. Explain how memory hierarchy, data movement, quantisation and low-power hardware affect AI system performance.
-
-6. Describe how computer networks, Internet protocols, edge devices and cybersecurity mechanisms support interconnected intelligent systems.
-
-7. Explain the principles of Behaviourist AI and the interaction between intelligent agents and their environments.
-
-8. Describe how reinforcement learning uses states, actions, policies and rewards to improve decision-making.
-
-9. Compare Q-Learning, Deep Q-Networks, policy gradient methods and behavioural cloning.
-
-10. Identify and evaluate practical applications of Behaviourist AI in robotics, gaming, smart environments, healthcare and transportation.
-
-11. Critically examine the limitations, safety concerns, privacy risks and ethical implications of learning-based intelligent systems.
-
----
-
-## 4. Learning Structure and Recommended Study Schedule
-
-The module is organised into six learning blocks to support progressive understanding.
-
-| Learning Block | Chapters | Main Focus | Suggested Duration |
-|---|---|---|---|
-| A — Computing Foundations | 1–2 | AI hardware fundamentals and digital logic | 1.5–2 hours |
-| B — Architecture and Efficiency | 3–5 | Processor architectures, AI accelerators, memory and energy efficiency | 3–4 hours |
-| C — Connectivity and Protection | 6 | Networks, Internet communication and cybersecurity | 1–1.5 hours |
-| D — Intelligent Agents | 7–8 | Behaviourist AI and reinforcement learning fundamentals | 1.5–2 hours |
-| E — Learning Strategies | 9 | Reinforcement learning algorithms and behavioural cloning | 1–1.5 hours |
-| F — Applications and Evaluation | 10–11 | Real-world applications, limitations and responsible AI | 1.5–2 hours |
-
-**Suggested total learning time:** Approximately 10–13 hours, excluding additional assessment and revision time.
-
-The estimated durations are intended as flexible guidelines. Learners may spend additional time on more technically demanding chapters.
-
-### Learning Progression
-
-```mermaid
 flowchart TD
-    A["A — Computing Foundations"]
-    B["B — Architecture and Efficiency"]
-    C["C — Connectivity and Protection"]
-    D["D — Intelligent Agents"]
-    E["E — Learning Strategies"]
-    F["F — Applications and Evaluation"]
+    A["Hardware Foundations<br/>Chapters 1–2"]
+    B["Processor Architectures and Accelerators<br/>Chapters 3–4"]
+    C["Neural Networks and Hardware Efficiency<br/>Chapters 5–6"]
+    D["Intelligent Agents and Reinforcement Learning<br/>Chapters 7–8"]
+    E["Learning Algorithms<br/>Chapter 9"]
+    F["Applications and Responsible AI<br/>Chapters 10–11"]
 
     A --> B
     B --> C
@@ -153,665 +47,1304 @@ flowchart TD
 
 ---
 
-## 5. Learning Resources and Study Method
+## 2. Intended Learners and Prerequisites
 
-The module combines several educational resources to support different learning needs.
+### Who This Module Is For
 
-| Resource | Function |
-|---|---|
-| Shared Markdown | Primary reference for technical explanations, definitions and examples. |
-| Study Guide | Structured revision material that highlights important concepts. |
-| Presentation Slides | Visual explanations of chapter content. |
-| Video Tutorials | Audiovisual explanations that reinforce theoretical understanding. |
-| Test Bank | Assessment questions for evaluating knowledge and identifying learning gaps. |
-| Live Mini Lecture | Creative presentations that communicate technical concepts in an engaging manner. |
+This module is intended primarily for university students who wish to develop an understanding of computer hardware, artificial intelligence and intelligent learning systems.
 
-### Recommended Approach for Each Chapter
+It is particularly suitable for students interested in:
 
-1. Review the chapter's learning objectives.
-2. Read the corresponding Shared Markdown content.
-3. Identify unfamiliar technical terms.
-4. Watch the related video tutorial.
+- Computer science and engineering
+- Artificial intelligence
+- Computer architecture
+- Electronics and embedded systems
+- Neural networks
+- Robotics and autonomous systems
+- Reinforcement learning
+- Energy-efficient computing
+- Responsible artificial intelligence
+
+### Recommended Prior Knowledge
+
+Learners are encouraged to possess:
+
+- Basic computer literacy.
+- Elementary mathematical skills.
+- An understanding of basic arithmetic.
+- Familiarity with logical reasoning.
+- Basic knowledge of vectors and matrices for selected hardware and neural network concepts.
+
+Advanced programming experience is not required to follow the conceptual explanations in the presentations.
+
+### Learning Dependencies
+
+The chapters are organised progressively:
+
+- Chapters 1–2 establish the foundations required for understanding computer hardware.
+- Chapters 3–4 develop an understanding of processor architectures and specialised accelerators.
+- Chapters 5–6 connect neural network computations with hardware and memory efficiency.
+- Chapter 7 introduces intelligent agents before reinforcement learning is explored in Chapter 8.
+- Chapter 8 provides the conceptual foundation for the algorithms in Chapter 9.
+- Chapters 10–11 apply and critically evaluate the concepts introduced in earlier chapters.
+
+---
+
+## 3. Intended Learning Outcomes
+
+After completing this module, learners should be able to:
+
+1. Explain how computers represent information and identify the hardware components responsible for executing artificial intelligence workloads.
+
+2. Describe how digital logic, processor components and instruction sets enable computers to perform mathematical operations.
+
+3. Compare CPU, GPU and ASIC architectures and explain the differences between serial and parallel processing, SIMD and SIMT execution.
+
+4. Explain how MAC units, systolic arrays, NPUs, TPUs and FPGAs support specialised AI computations.
+
+5. Describe artificial neural networks, convolutional neural networks and Transformer architectures, including their relationship with computational hardware.
+
+6. Explain how memory hierarchy, data reuse, tiling, Network-on-Chip architectures and low-power design influence computational efficiency.
+
+7. Distinguish between behaviourism and cognitivism and explain how intelligent agents interact with their environments.
+
+8. Describe the fundamental components of reinforcement learning, including states, actions, rewards, policies and Markov Decision Processes.
+
+9. Compare Q-Learning, Deep Q-Networks, policy gradient methods and behavioural cloning.
+
+10. Identify real-world applications of Behaviourist AI in robotics, gaming, smart homes, healthcare and driving-related systems.
+
+11. Evaluate the technical, practical and ethical limitations of Behaviourist AI, including reward hacking, safety, generalisation, bias and privacy.
+
+---
+
+## 4. Suggested Learning Route
+
+The module is divided into six progressive learning blocks.
+
+| Learning Block | Chapters | Main Focus | Suggested Study Time |
+|---|---|---|---|
+| A — Computing Foundations | 1–2 | Hardware fundamentals, data representation and digital logic | 1.5–2 hours |
+| B — Processing Architectures | 3–4 | CPUs, GPUs, ASICs and AI accelerators | 2–2.5 hours |
+| C — Neural Networks and Efficiency | 5–6 | Neural network architectures, memory and low-power hardware | 2–2.5 hours |
+| D — Intelligent Behaviour | 7–8 | AI agents and reinforcement learning fundamentals | 1.5–2 hours |
+| E — Learning Algorithms | 9 | Q-Learning, DQN, policy gradients and behavioural cloning | 1–1.5 hours |
+| F — Applications and Responsibility | 10–11 | Real-world applications, limitations and ethical considerations | 1.5–2 hours |
+
+**Estimated total study time:** Approximately 9.5–12.5 hours, excluding additional assessment and revision time.
+
+These durations are recommended study allocations rather than the actual duration of the presentation recordings.
+
+---
+
+## 5. How to Use This Module
+
+The module combines theoretical explanations, visual presentations, video tutorials and knowledge assessments.
+
+For each chapter, learners are encouraged to follow this sequence:
+
+1. Read the chapter's learning objectives.
+2. Refer to the corresponding Shared Markdown.
+3. Study the presentation slides.
+4. Watch the relevant video tutorial.
 5. Review important concepts using the Study Guide.
-6. Attempt the relevant Test Bank questions.
-7. Check your answers and revisit areas of difficulty.
+6. Attempt the corresponding Test Bank questions.
+7. Review incorrect answers and revisit difficult concepts.
 
-### Revision Approach
+### Recommended Learning Cycle
 
-Learners preparing for assessments may focus on:
+```mermaid
+flowchart LR
+    A[Understand] --> B[Visualise]
+    B --> C[Apply]
+    C --> D[Assess]
+    D --> E[Reflect]
+    E --> A
+```
 
-- Important definitions and technical terminology.
-- Comparisons between technologies and algorithms.
-- Diagrams explaining system architectures.
-- Worked examples and practical applications.
-- Chapter learning outcomes.
-- Test Bank questions and explained answers.
+### For Quick Revision
+
+Learners with limited study time should prioritise:
+
+- Chapter learning objectives.
+- Important definitions.
+- Technical comparison tables.
+- Worked examples.
+- Architecture and process diagrams.
+- Chapter summaries.
+- Test Bank questions.
 
 ---
 
 ## 6. Table of Contents
 
-### Part I — Computer Hardware
+### Block A — Computing Foundations
 
-The computational foundations of modern artificial intelligence systems.
-
-- [Chapter 1 — Intro to AI Hardware Foundations](#chapter-1--intro-to-ai-hardware-foundations)
+- [Chapter 1 — Introduction to Computer Hardware for AI](#chapter-1--introduction-to-computer-hardware-for-ai)
 - [Chapter 2 — Digital Logic and Computer Organisation](#chapter-2--digital-logic-and-computer-organisation)
+
+### Block B — Processing Architectures
+
 - [Chapter 3 — CPU, GPU and ASIC Architectures](#chapter-3--cpu-gpu-and-asic-architectures)
 - [Chapter 4 — AI Accelerators](#chapter-4--ai-accelerators)
-- [Chapter 5 — Memory and Low-Power Hardware](#chapter-5--memory-and-low-power-hardware)
 
-### Part II — Network
+### Block C — Neural Networks and Hardware Efficiency
 
-The communication infrastructure of interconnected computing systems.
+- [Chapter 5 — Neural Network Architectures](#chapter-5--neural-network-architectures)
+- [Chapter 6 — Memory Hierarchy, Network-on-Chip and Low-Power Design](#chapter-6--memory-hierarchy-network-on-chip-and-low-power-design)
 
-- [Chapter 6 — Networks, Internet and Cybersecurity Fundamentals](#chapter-6--networks-internet-and-cybersecurity-fundamentals)
-
-### Part III — Behaviourist AI
-
-Intelligent agents, learning mechanisms and adaptive decision-making.
+### Block D — Intelligent Behaviour
 
 - [Chapter 7 — Introduction to Behaviorist AI](#chapter-7--introduction-to-behaviorist-ai)
 - [Chapter 8 — Fundamentals of Reinforcement Learning](#chapter-8--fundamentals-of-reinforcement-learning)
+
+### Block E — Learning Algorithms
+
 - [Chapter 9 — Reinforcement Learning Algorithms](#chapter-9--reinforcement-learning-algorithms)
+
+### Block F — Applications and Responsibility
+
 - [Chapter 10 — Applications of Behaviorist AI](#chapter-10--applications-of-behaviorist-ai)
 - [Chapter 11 — Challenges and Limitations of Behaviorist AI](#chapter-11--challenges-and-limitations-of-behaviorist-ai)
 
 ---
 
-## 7. Chapter Content Outline
+## 7. Detailed Chapter Content
 
-# PART I — COMPUTER HARDWARE
+## BLOCK A — COMPUTING FOUNDATIONS
 
-*Understanding the physical and computational foundations of artificial intelligence.*
+### Chapter 1 — Introduction to Computer Hardware for AI
 
----
+**Presentation:** 13 slides  
+**Learning Focus:** Physical Foundations of Intelligent Computing
 
-### Chapter 1 — Intro to AI Hardware Foundations
+#### Content Outline
 
-**Chapter Owner:** Singam  
-**Status:** `done`
+- 1.1 Why hardware matters for artificial intelligence
+- 1.2 Digital information
+  - Bits and bytes
+  - Binary representation
+  - Binary-to-decimal conversion
+- 1.3 Core computer hardware
+  - CPU
+  - RAM
+  - Storage
+  - Input and output devices
+  - GPU
+- 1.4 Von Neumann architecture
+- 1.5 Program execution
+- 1.6 Traditional computing versus AI workloads
+- 1.7 Training versus inference
+  - Model learning
+  - Weight updates
+  - Predictions
+  - Computational requirements
+  - Memory requirements
+- 1.8 Hardware performance metrics
+  - TOPS
+  - TOPS/W
+  - Latency
+  - Throughput considerations
+- 1.9 Real-world example: Voice assistant
+- 1.10 Chapter summary
 
-#### Main Topics
+#### Learning Objectives
 
-- 1.1 Introduction to AI hardware
-- 1.2 Traditional computing versus AI computing
-- 1.3 Von Neumann architecture
-- 1.4 The Von Neumann bottleneck
-- 1.5 AI training versus inference
-- 1.6 Hardware performance metrics
-- 1.7 TOPS and FLOPS
-- 1.8 Energy efficiency and computational latency
-- 1.9 Introduction to specialised AI hardware
+Learners should be able to:
 
-#### Learning Focus
+- Explain how computers represent digital information.
+- Identify the functions of major computer hardware components.
+- Understand the Von Neumann computing model.
+- Compare traditional computing and AI workloads.
+- Distinguish between training and inference.
+- Interpret TOPS, TOPS/W and latency.
 
-Understand why artificial intelligence workloads require specialised computational architectures and how hardware performance affects AI capabilities.
+#### Examples Presented
 
-#### Suggested Learning Activities
+| Example | Main Concept |
+|---|---|
+| Binary 1010₂ = 10 | Digital data representation |
+| AI model training | High computational throughput |
+| Battery-powered AI devices | Energy efficiency |
+| Real-time AI cameras | Low inference latency |
+| Voice assistant | Hardware supporting everyday AI applications |
 
-- Compare the hardware requirements of AI training and inference.
-- Examine the performance specifications of different AI processors.
+#### Key Takeaway
 
-#### Key Question
-
-> Why are traditional computing architectures not always efficient for modern artificial intelligence workloads?
+Artificial intelligence relies on physical hardware. Different AI workloads require different combinations of computational performance, memory capacity, response time and energy efficiency.
 
 ---
 
 ### Chapter 2 — Digital Logic and Computer Organisation
 
-**Chapter Owner:** Sharon  
-**Status:** `done`
+**Presentation:** 13 slides  
+**Learning Focus:** From Binary Information to Hardware Computation
 
-#### Main Topics
+#### Content Outline
 
-- 2.1 Bits and bytes
-- 2.2 Binary representation
-- 2.3 Fundamental logic gates
-- 2.4 Boolean algebra
-- 2.5 Half adders
-- 2.6 Arithmetic Logic Units (ALUs)
-- 2.7 Registers
-- 2.8 Instruction sets
-- 2.9 Multiply-accumulate (MAC) operations
-- 2.10 Hardware-level matrix multiplication
+- 2.1 Binary number systems
+  - Bits
+  - Bytes
+  - Binary and decimal place values
+- 2.2 How different information becomes bits
+  - Numeric representations
+  - Text encoding
+  - ASCII
+  - Digital images and pixels
+- 2.3 Representing sound and video
+  - Audio sampling
+  - Video frames
+  - Lossless compression
+  - Lossy compression
+- 2.4 Logic gates and Boolean logic
+  - AND
+  - OR
+  - NOT
+  - XOR
+- 2.5 From logic gates to digital circuits
+  - Half adders
+  - Sum bits
+  - Carry bits
+- 2.6 Internal processor components
+  - Arithmetic Logic Unit (ALU)
+  - Registers
+  - Control unit
+- 2.7 Instruction Set Architecture (ISA)
+  - ADD
+  - LOAD
+  - STORE
+- 2.8 Program execution
+  - Program counter
+  - Fetch
+  - Decode
+  - Execute
+- 2.9 Matrix multiplication
+- 2.10 Multiply-accumulate (MAC) operations
+- 2.11 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Understand how fundamental digital circuits perform computational operations and how these operations support more complex AI calculations.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Represent different forms of information using bits.
+- Explain logic gates, digital circuits and processor components.
+- Trace an instruction from memory to its computational result.
+- Connect matrix multiplication to digital hardware operations.
 
-- Construct a truth table for basic logic gates.
-- Trace a simple multiply-accumulate operation and relate it to matrix multiplication.
+#### Worked Examples Presented
 
-#### Key Question
+**Example 1 — Binary Representation**
 
-> How do simple digital circuits combine to perform complex mathematical computations?
+Binary 1010:
+
+1 × 8 + 0 × 4 + 1 × 2 + 0 × 1 = 10
+
+**Example 2 — Half Adder**
+
+| Input A | Input B | Sum | Carry |
+|---|---|---|---|
+| 1 | 1 | 0 | 1 |
+
+**Example 3 — Instruction Execution**
+
+```mermaid
+flowchart LR
+    A["LOAD 2 and 3"] --> B["ADD"]
+    B --> C["Result: 5"]
+    C --> D["STORE"]
+```
+
+**Example 4 — Multiply-Accumulate**
+
+Given the row [2, 4] and column [3, 5]:
+
+2 × 3 + 4 × 5 = 26
+
+#### Key Takeaway
+
+Complex AI computations are constructed from fundamental digital operations. Logic gates, processor instructions and repeated multiply-accumulate operations form the foundation of hardware-level computation.
 
 ---
 
+## BLOCK B — PROCESSING ARCHITECTURES
+
 ### Chapter 3 — CPU, GPU and ASIC Architectures
 
-**Chapter Owner:** Lim Qi Shean  
-**Status:** `done`
+**Presentation:** 13 slides  
+**Learning Focus:** Choosing How to Organise Computation
 
-#### Main Topics
+#### Content Outline
 
-- 3.1 Introduction to processor architectures
-- 3.2 Central Processing Unit (CPU) architecture
-- 3.3 Graphics Processing Unit (GPU) architecture
-- 3.4 Serial versus parallel processing
-- 3.5 SIMD execution
-- 3.6 SIMT execution
-- 3.7 Application-Specific Integrated Circuits (ASICs)
-- 3.8 Hardware performance comparisons
-- 3.9 Architectural advantages and limitations
-- 3.10 Processor selection for AI workloads
+- 3.1 Central Processing Units (CPUs)
+  - General-purpose computing
+  - Processor cores
+  - Control flow
+  - Flexible instruction execution
+- 3.2 Serial and parallel processing
+  - Sequential operations
+  - Simultaneous operations
+  - Computational dependencies
+- 3.3 Graphics Processing Units (GPUs)
+  - Parallel calculations
+  - Computational throughput
+  - Repeated arithmetic operations
+- 3.4 SIMD execution
+  - Single Instruction, Multiple Data
+  - Vector operations
+- 3.5 SIMT execution
+  - Single Instruction, Multiple Threads
+  - Threads
+  - Warps
+  - Branch divergence
+- 3.6 Application-Specific Integrated Circuits (ASICs)
+  - Dedicated circuits
+  - Hardware specialisation
+  - Flexibility trade-offs
+- 3.7 Selecting an appropriate processor
+  - Workload requirements
+  - Memory requirements
+  - Power consumption
+  - Software compatibility
+- 3.8 How processors work together
+  - Preprocessing
+  - Accelerated computation
+  - Postprocessing
+  - Data transfer overhead
+  - Synchronisation
+- 3.9 AI image recognition example
+- 3.10 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Compare general-purpose, parallel and specialised processing architectures and understand their suitability for different computational tasks.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Define CPUs, GPUs and ASICs.
+- Compare serial and parallel execution.
+- Explain SIMD and SIMT using simple examples.
+- Identify suitable hardware based on workload, memory, power and software requirements.
 
-- Create a comparison table for CPU, GPU and ASIC architectures.
-- Select an appropriate processor for different computing and AI scenarios.
+#### Processor Comparison
 
-#### Key Question
+| Processor | Main Strength | Main Consideration |
+|---|---|---|
+| CPU | Flexible general-purpose computing | Workload complexity and available parallelism |
+| GPU | High-throughput parallel computing | Data movement and workload suitability |
+| ASIC | Specialised computation | Reduced flexibility and design effort |
 
-> Why might a GPU or ASIC perform certain AI computations more efficiently than a CPU?
+#### Example — AI Image Recognition
+
+```mermaid
+flowchart LR
+    A["CPU<br/>Load and prepare image"]
+    B["GPU or ASIC<br/>Execute model computations"]
+    C["CPU<br/>Interpret and display prediction"]
+
+    A --> B
+    B --> C
+```
+
+#### Key Takeaway
+
+Different processor architectures are optimised for different workloads. Practical performance depends not only on computational capability but also on memory, software compatibility and data movement.
 
 ---
 
 ### Chapter 4 — AI Accelerators
 
-**Chapter Owner:** Singam  
-**Status:** `done`
+**Presentation:** 12 slides  
+**Learning Focus:** Specialised Hardware for Repeated AI Calculations
 
-#### Main Topics
+#### Content Outline
 
 - 4.1 Introduction to AI accelerators
+  - Arithmetic units
+  - Local memory
+  - Control logic
 - 4.2 Multiply-accumulate units
+  - Multiplication
+  - Accumulation
+  - Running totals
 - 4.3 Systolic arrays
-- 4.4 Neural Processing Units (NPUs)
-- 4.5 Tensor Processing Units (TPUs)
-- 4.6 Field-Programmable Gate Arrays (FPGAs)
-- 4.7 Hardware specialisation
-- 4.8 Data reuse
-- 4.9 Energy-efficient AI acceleration
-- 4.10 Hardware selection for training and inference
+  - Processing-unit grids
+  - Neighbouring processing units
+  - Clock cycles
+  - Coordinated data movement
+- 4.4 Data reuse
+  - Local storage
+  - Repeated operations
+  - Reduced memory transfers
+- 4.5 Neural Processing Units (NPUs)
+  - Neural network operations
+  - Supported workloads
+  - Device and system implementations
+- 4.6 Tensor Processing Units (TPUs)
+  - Tensors
+  - Vectors
+  - Matrices
+  - Systolic array-based matrix units
+- 4.7 Field-Programmable Gate Arrays (FPGAs)
+  - Reconfigurable logic
+  - Custom computational pipelines
+  - Design constraints
+- 4.8 Choosing an AI accelerator
+  - Computational requirements
+  - Memory bandwidth
+  - Hardware flexibility
+  - Software compatibility
+- 4.9 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Understand how specialised AI accelerators improve computational performance and energy efficiency through hardware architectures optimised for artificial intelligence workloads.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Define NPUs, TPUs and FPGAs.
+- Explain the operation of MAC units.
+- Understand how systolic arrays coordinate computations.
+- Compare specialised circuit structures with reconfigurable hardware.
+- Explain why memory and software influence accelerator performance.
 
-- Compare NPUs, TPUs and FPGAs based on performance, power consumption, flexibility and cost.
-- Illustrate how a systolic array performs matrix computations.
+#### Accelerator Comparison
 
-#### Key Question
+| Technology | Main Characteristic |
+|---|---|
+| NPU | Specialised processing for neural network computations |
+| TPU | Custom accelerator for machine learning and tensor operations |
+| FPGA | Reconfigurable logic that can implement customised pipelines |
+| Systolic Array | Coordinated grid of processing units supporting repeated arithmetic and data reuse |
+| MAC Unit | Performs multiplication and accumulates the result |
 
-> How does hardware specialisation make artificial intelligence faster and more energy-efficient?
+#### Example — MAC Operation
 
----
+Starting with an accumulator value of zero:
 
-### Chapter 5 — Memory and Low-Power Hardware
+| Operation | Running Total |
+|---|---:|
+| Initial value | 0 |
+| Add 2 × 3 | 6 |
+| Add 4 × 5 | 26 |
 
-**Chapter Owner:** Ramon  
-**Status:** `done`
+#### Key Takeaway
 
-#### Main Topics
-
-- 5.1 Introduction to memory hierarchy
-- 5.2 SRAM and DRAM
-- 5.3 Memory bandwidth
-- 5.4 Memory bottlenecks
-- 5.5 Data movement and computational efficiency
-- 5.6 Network-on-Chip (NoC)
-- 5.7 Embedded computing systems
-- 5.8 TinyML
-- 5.9 Quantisation
-- 5.10 Low-power hardware design
-
-#### Learning Focus
-
-Explore how memory access, data movement and energy consumption influence the performance of modern computing and artificial intelligence systems.
-
-#### Suggested Learning Activities
-
-- Compare SRAM and DRAM in terms of speed, capacity and cost.
-- Explain how quantisation can reduce the resource requirements of an AI model.
-
-#### Key Question
-
-> Why is efficient data movement sometimes as important as computational processing power?
-
----
-
-# PART II — NETWORK
-
-*Understanding how intelligent computing systems communicate and remain secure.*
-
----
-
-### Chapter 6 — Networks, Internet and Cybersecurity Fundamentals
-
-**Chapter Owner:** Ramon  
-**Status:** `done`
-
-#### Section A — Network Fundamentals
-
-- 6.1 Introduction to computer networks
-- 6.2 Personal Area Networks (PAN)
-- 6.3 Local Area Networks (LAN)
-- 6.4 Metropolitan Area Networks (MAN)
-- 6.5 Wide Area Networks (WAN)
-- 6.6 Network topologies
-- 6.7 Network devices and communication
-
-#### Section B — Internet Fundamentals
-
-- 6.8 The TCP/IP communication model
-- 6.9 Internet addressing
-- 6.10 Domain Name System (DNS)
-- 6.11 Web requests and responses
-- 6.12 Internet of Things (IoT)
-- 6.13 Edge devices and cloud systems
-
-#### Section C — Cybersecurity Fundamentals
-
-- 6.14 Information privacy
-- 6.15 Authentication
-- 6.16 Encryption
-- 6.17 Secure communication
-- 6.18 Protection of interconnected systems
-
-#### Learning Focus
-
-Understand how computing devices communicate through networks and how cybersecurity mechanisms protect information exchanged between intelligent systems.
-
-#### Suggested Learning Activities
-
-- Draw a network connecting IoT sensors, an edge device and a cloud system.
-- Trace the communication process that occurs when a user accesses a website.
-
-#### Key Question
-
-> How can interconnected intelligent devices exchange information efficiently while maintaining security?
+AI accelerators improve computational efficiency through specialised arithmetic structures and data reuse. Their effectiveness still depends on available memory bandwidth, supported operations and compatible software.
 
 ---
 
-# PART III — BEHAVIOURIST AI
+## BLOCK C — NEURAL NETWORKS AND HARDWARE EFFICIENCY
 
-*Understanding intelligent behaviour through interaction, feedback and learning.*
+### Chapter 5 — Neural Network Architectures
+
+**Presentation:** 13 slides  
+**Learning Focus:** Connecting AI Models with Computational Hardware
+
+#### Content Outline
+
+- 5.1 Introduction to neural networks
+  - Learning patterns from examples
+  - Input layers
+  - Hidden layers
+  - Output layers
+- 5.2 How an artificial neuron computes
+  - Inputs
+  - Weights
+  - Bias
+  - Weighted sums
+  - Activation functions
+  - Nonlinearity
+- 5.3 Artificial Neural Networks (ANNs)
+  - Fully connected layers
+  - General pattern recognition
+  - Sensor-based predictions
+- 5.4 Convolutional Neural Networks (CNNs)
+  - Input images
+  - Filters
+  - Feature maps
+  - Classification
+  - Weight reuse
+- 5.5 CNNs and parallel hardware
+  - Repeated calculations
+  - Convolutions
+  - Matrix operations
+  - MAC units
+- 5.6 Transformer architectures
+  - Tokens
+  - Attention
+  - Representation layers
+  - Sequence processing
+- 5.7 Self-attention
+  - Relationships between tokens
+  - Attention scores
+  - Information combination
+  - Memory requirements
+- 5.8 Comparing ANNs, CNNs and Transformers
+- 5.9 Mapping neural networks onto hardware
+  - Neural network operations
+  - Matrix multiplication
+  - MAC operations
+  - CPU, GPU and AI accelerators
+- 5.10 Chapter summary
+
+#### Learning Objectives
+
+Learners should be able to:
+
+- Understand neural network layers, weights and activation functions.
+- Explain how CNNs process images.
+- Understand how Transformers use attention to process sequences.
+- Relate neural network operations to computational hardware and specialised accelerators.
+
+#### Artificial Neuron
+
+The neuron combines weighted inputs and bias before applying an activation function.
+
+```mermaid
+flowchart LR
+    A[Inputs] --> B[Weights]
+    B --> C[Weighted Sum and Bias]
+    C --> D[Activation Function]
+    D --> E[Output]
+```
+
+The weighted sum can be represented as:
+
+$$z = \sum_{i=1}^{n} w_i x_i + b$$
+
+#### Architecture Comparison
+
+| Architecture | Main Strength | Example | Main Computation |
+|---|---|---|---|
+| ANN | General pattern learning | Machine-condition prediction from sensor readings | Dense matrix operations |
+| CNN | Local spatial pattern recognition | Image recognition | Convolutions |
+| Transformer | Relationships between sequence elements | Text processing | Attention matrices |
+
+#### Examples Presented
+
+- Predicting machine conditions using temperature, pressure and vibration readings.
+- Recognising objects in images through filters and feature maps.
+- Using attention to relate words within a sentence.
+- Mapping neural network calculations onto CPUs, GPUs and AI accelerators.
+
+#### Key Takeaway
+
+Neural network architectures determine the mathematical operations required by an AI model, while the underlying hardware determines how efficiently these operations are executed.
 
 ---
+
+### Chapter 6 — Memory Hierarchy, Network-on-Chip and Low-Power Design
+
+**Presentation:** 13 slides  
+**Learning Focus:** Efficient Data Movement and Resource-Constrained AI
+
+#### Content Outline
+
+- 6.1 Memory hierarchy
+  - Registers
+  - Cache
+  - Main memory
+  - Storage
+  - Speed, capacity and cost
+- 6.2 SRAM and DRAM
+  - Static Random-Access Memory
+  - Dynamic Random-Access Memory
+  - Volatility
+  - Refresh requirements
+  - Memory density
+- 6.3 Data movement bottlenecks
+  - Memory bandwidth
+  - Memory latency
+  - Processor waiting time
+  - Energy cost of data movement
+- 6.4 Data reuse
+  - Temporary buffers
+  - Local storage
+  - Reusing model weights
+- 6.5 Tiling
+  - Dividing computations into smaller blocks
+  - Local memory constraints
+  - Partial results
+  - Matrix multiplication
+- 6.6 Network-on-Chip (NoC)
+  - On-chip communication
+  - Links
+  - Routers
+  - Packets
+  - Processor cores and memory controllers
+- 6.7 Embedded systems
+  - Microcontrollers
+  - Sensors
+  - Device-specific computing
+- 6.8 TinyML
+  - Resource-constrained machine learning
+  - Local inference
+  - Model deployment
+- 6.9 Reducing power and memory consumption
+  - Quantisation
+  - Duty cycling
+  - Efficient models
+  - Data reuse
+  - Accuracy and response-time trade-offs
+- 6.10 Chapter summary
+
+#### Learning Objectives
+
+Learners should be able to:
+
+- Explain the memory hierarchy.
+- Distinguish between SRAM and DRAM.
+- Connect data movement with computational performance and energy consumption.
+- Explain data reuse and tiling.
+- Understand communication between components inside a chip.
+- Describe embedded systems and TinyML applications.
+
+#### Memory Hierarchy
+
+```mermaid
+flowchart TD
+    A["Registers<br/>Immediate processor values"]
+    B["Cache<br/>Frequently used data"]
+    C["Main Memory<br/>Active programs and data"]
+    D["Storage<br/>Persistent information"]
+
+    A --> B
+    B --> C
+    C --> D
+```
+
+#### SRAM and DRAM Comparison
+
+| Characteristic | SRAM | DRAM |
+|---|---|---|
+| Refresh requirement | No periodic refresh while powered | Requires periodic refresh |
+| Typical speed | Faster | Slower |
+| Density | Lower | Higher |
+| Cost per bit | Higher | Lower |
+| Common use | Cache and local buffers | Main memory |
+| Volatility | Volatile | Volatile |
+
+#### Example — Data Reuse
+
+A model weight used for 16 inputs can be loaded into a nearby buffer and reused rather than repeatedly retrieved from distant memory.
+
+This reduces unnecessary data movement.
+
+#### Example — TinyML Machine Monitoring
+
+```mermaid
+flowchart LR
+    A["Vibration Sensor"]
+    B["Microcontroller"]
+    C["Local TinyML Inference"]
+    D["Possible Machine Fault Detected"]
+
+    A --> B
+    B --> C
+    C --> D
+```
+
+#### Low-Power Design Techniques
+
+| Technique | Purpose | Consideration |
+|---|---|---|
+| Quantisation | Reduce numerical precision and storage requirements | May affect model accuracy |
+| Data reuse | Reduce repeated memory transfers | Depends on local memory capacity |
+| Tiling | Process smaller blocks of data | Tile size must fit available memory |
+| Duty cycling | Reduce power consumption during idle periods | May increase response delay |
+| TinyML | Run small models on constrained devices | Limited processing and memory resources |
+
+#### Key Takeaway
+
+AI performance is determined not only by processing speed but also by how efficiently information moves through the system. Memory optimisation and low-power design enable intelligent applications to operate on smaller and more resource-constrained devices.
+
+---
+
+## BLOCK D — INTELLIGENT BEHAVIOUR
 
 ### Chapter 7 — Introduction to Behaviorist AI
 
-**Chapter Owner:** Sharon  
-**Status:** `done`
+**Presentation:** 7 slides  
+**Learning Focus:** Observable Behaviour and Environmental Interaction
 
-#### Main Topics
+#### Content Outline
 
-- 7.1 Introduction to Behaviourist AI
-- 7.2 The behaviourist perspective
-- 7.3 Behaviourism versus cognitivism
-- 7.4 Intelligent agents
-- 7.5 Agent environments
-- 7.6 Observations and actions
-- 7.7 The agent-environment interaction loop
-- 7.8 Environmental feedback and adaptive behaviour
+- 7.1 Introduction to Behaviorist AI
+- 7.2 Behaviorism versus cognitivism
+- 7.3 What is an AI agent?
+- 7.4 Agents and environments
+- 7.5 Observations and actions
+- 7.6 The agent-environment loop
+- 7.7 Perception, decision-making and action
+- 7.8 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Understand how intelligent agents interact with their environments and how observable behaviour can be influenced by experience and feedback.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Define Behaviorist AI and its fundamental principles.
+- Compare behaviorism and cognitivism.
+- Identify agents, environments, observations and actions.
+- Explain the agent-environment interaction loop.
+- Describe how intelligent agents perceive, decide and act.
 
-- Identify the agent, environment, observations and actions in a robotic navigation scenario.
-- Compare the behaviourist and cognitivist approaches to intelligence.
+#### Two Perspectives on Intelligence
 
-#### Key Question
+| Perspective | Main Focus |
+|---|---|
+| Behaviorism | Observable actions and behaviour shaped by experience |
+| Cognitivism | Internal processes such as memory, reasoning and planning |
 
-> How can an intelligent agent develop effective behaviour through interactions with its environment?
+#### Agent-Environment Interaction
+
+```mermaid
+flowchart LR
+    A[Environment] --> B[Observation]
+    B --> C[AI Agent]
+    C --> D[Decision]
+    D --> E[Action]
+    E --> A
+```
+
+#### Key Takeaway
+
+Behaviorist AI focuses on observable actions and how experience shapes behaviour. Intelligent agents continuously observe their environments, make decisions and perform actions to achieve objectives.
 
 ---
 
 ### Chapter 8 — Fundamentals of Reinforcement Learning
 
-**Chapter Owner:** Lim Qi Shean  
-**Status:** `done`
+**Presentation:** 7 slides  
+**Learning Focus:** Learning Through Actions, Rewards and Feedback
 
-#### Main Topics
+#### Content Outline
 
 - 8.1 Introduction to reinforcement learning
-- 8.2 Agents and environments
-- 8.3 States and actions
-- 8.4 Rewards and penalties
-- 8.5 Policies
-- 8.6 State transitions
-- 8.7 Markov Decision Processes (MDPs)
-- 8.8 Reward-based feedback
-- 8.9 Long-term cumulative rewards
+- 8.2 Learning through trial and error
+- 8.3 Rewards and penalties
+- 8.4 Fundamental reinforcement learning components
+  - Agent
+  - Environment
+  - State
+  - Action
+  - Reward
+  - Policy
+- 8.5 State transitions
+- 8.6 Markov Decision Processes (MDPs)
+- 8.7 Long-term cumulative rewards
+- 8.8 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Understand how intelligent agents learn to improve decision-making through repeated interactions, actions and reward-based feedback.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Define reinforcement learning.
+- Identify the fundamental components of reinforcement learning.
+- Explain how rewards and penalties influence learning.
+- Understand Markov Decision Processes.
+- Describe how states and actions contribute to sequential decision-making.
 
-- Design a simple reward system for a maze-solving agent.
-- Identify the states, actions, transitions and rewards within a decision-making environment.
+#### Reinforcement Learning Components
 
-#### Key Question
+| Component | Meaning |
+|---|---|
+| Agent | The system that makes decisions |
+| Environment | The surroundings in which the agent operates |
+| State | The current situation |
+| Action | A decision made by the agent |
+| Reward | Numerical feedback from the environment |
+| Policy | The strategy used to select actions |
+| Transition | Movement from one state to another |
 
-> How does an intelligent agent learn which actions produce better outcomes over time?
+#### Reinforcement Learning Cycle
+
+```mermaid
+flowchart LR
+    A[Current State] --> B[Choose Action]
+    B --> C[Environment]
+    C --> D[Reward and Next State]
+    D --> E[Learning Update]
+    E --> B
+```
+
+#### Key Takeaway
+
+Reinforcement learning enables agents to improve decision-making through interactions with their environments. The objective is to maximise cumulative rewards rather than simply obtain the largest immediate reward.
 
 ---
+
+## BLOCK E — LEARNING ALGORITHMS
 
 ### Chapter 9 — Reinforcement Learning Algorithms
 
-**Chapter Owner:** Lim Qi Shean  
-**Status:** `done`
+**Presentation:** 11 slides  
+**Learning Focus:** Learning Effective Behavioural Strategies
 
-#### Main Topics
+#### Content Outline
 
 - 9.1 Introduction to reinforcement learning algorithms
+  - Observe
+  - Act
+  - Learn
 - 9.2 Q-Learning
-- 9.3 Q-values and action-value estimation
-- 9.4 Deep Q-Networks (DQN)
-- 9.5 Policy gradient methods
-- 9.6 Exploration versus exploitation
-- 9.7 Behavioural cloning
-- 9.8 Learning from expert demonstrations
-- 9.9 Reinforcement learning versus imitation learning
-- 9.10 Comparison of learning approaches
+  - Q-values
+  - Action-value estimation
+  - Selecting actions
+  - Updating learned values
+- 9.3 Deep Q-Networks (DQN)
+  - Neural network-based value estimation
+  - Complex state spaces
+  - Estimating action values
+- 9.4 Policy gradient methods
+  - Decision-making policies
+  - Feedback
+  - Direct policy improvement
+- 9.5 Exploration versus exploitation
+  - Trying new actions
+  - Selecting known successful actions
+  - Balancing learning and performance
+- 9.6 Behavioral cloning
+  - Expert demonstrations
+  - Learning through imitation
+- 9.7 Reinforcement learning versus behavioral cloning
+- 9.8 Comparing reinforcement learning algorithms
+- 9.9 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Compare different learning algorithms and understand how intelligent agents develop effective behavioural strategies through experience or expert demonstrations.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Explain the purpose of reinforcement learning algorithms.
+- Describe how Q-Learning operates.
+- Understand how Deep Q-Networks estimate action values.
+- Explain the principles of policy gradient methods.
+- Distinguish exploration from exploitation.
+- Compare reinforcement learning with behavioral cloning.
 
-- Examine how action values change in a simple Q-Learning example.
-- Compare reinforcement learning and behavioural cloning for a robotic learning task.
+#### Learning Algorithm Comparison
 
-#### Key Question
+| Learning Method | Main Principle | Suitable Application |
+|---|---|---|
+| Q-Learning | Learns the expected value of actions | Small and discrete decision environments |
+| Deep Q-Network | Uses a neural network to estimate action values | Complex state spaces with discrete actions |
+| Policy Gradient | Directly improves the agent's policy | Problems requiring flexible action strategies |
+| Behavioral Cloning | Learns from expert demonstrations | Tasks where expert examples are available |
 
-> How do different learning algorithms enable intelligent agents to improve their decisions?
+#### Exploration versus Exploitation
+
+| Exploration | Exploitation |
+|---|---|
+| Tries unfamiliar actions | Selects known successful actions |
+| May discover better strategies | Uses existing knowledge |
+| May require additional time and resources | May overlook better alternatives |
+
+#### Example — Maze Navigation
+
+An intelligent robot may explore a new route to discover a more effective path or exploit a previously successful route to reach its destination.
+
+#### Key Takeaway
+
+Different learning algorithms solve different decision-making problems. Effective learning requires appropriate strategies, meaningful feedback and a balance between exploring new actions and using existing knowledge.
 
 ---
 
+## BLOCK F — APPLICATIONS AND RESPONSIBILITY
+
 ### Chapter 10 — Applications of Behaviorist AI
 
-**Chapter Owner:** Lim Yun May  
-**Status:** `done`
+**Presentation:** 11 slides  
+**Learning Focus:** Applying Learned Behaviour to Real-World Systems
 
-#### Main Topics
+#### Content Outline
 
-- 10.1 Introduction to practical Behaviourist AI
-- 10.2 Robotics and robotic learning
-- 10.3 Game-playing agents
-- 10.4 Adaptive smart homes
-- 10.5 Healthcare assistive tasks
-- 10.6 Learning-based driving
-- 10.7 Learning through environmental feedback
-- 10.8 Learning from demonstrations
+- 10.1 Overview of real-world applications
+- 10.2 From feedback to learned behaviour
+  - Observe
+  - Act
+  - Receive feedback
+  - Learn
+- 10.3 Robotics and learning-based driving
+  - Gesture responses
+  - Expert demonstrations
+  - Safety validation
+- 10.4 Robotics: learning through action
+  - Sensor observations
+  - Robotic movement
+  - Gripper control
+  - Object handling
+- 10.5 Behaviorist AI in games
+  - Game-playing agents
+  - Simulated environments
+  - Rewards and penalties
+- 10.6 Maze-learning example
+- 10.7 Adaptive smart homes
+  - Occupancy
+  - User preferences
+  - Lighting and temperature adjustment
+  - Resident feedback
+- 10.8 Healthcare assistive tasks
+  - Caregiver demonstrations
+  - Robotic practice
+  - Human corrections
+  - Wearable sensor information
 - 10.9 Learned behaviour versus fixed-rule automation
+- 10.10 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Explore how Behaviourist AI can be applied to real-world systems and distinguish genuinely learned behaviour from conventional programmed responses.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Describe how Behaviorist AI is used in robotics and gaming.
+- Explain how rewards and feedback influence game agents.
+- Identify potential applications in smart homes, healthcare and driving.
+- Describe how robots improve their actions through experience.
+- Distinguish learned behaviour from fixed-rule automation.
 
-- Identify examples of Behaviourist AI in everyday technology.
-- Compare an adaptive smart home system with a fixed-rule automation system.
+#### Real-World Applications
 
-#### Key Question
+| Application | Example |
+|---|---|
+| Robotics | Learning how to detect and pick up objects |
+| Gaming | Developing effective strategies through rewards and penalties |
+| Smart Homes | Adapting lighting and temperature to resident preferences |
+| Healthcare | Learning assistive movements from caregiver demonstrations |
+| Driving | Developing driving-related actions from expert examples |
 
-> What makes a learning-based intelligent system different from a conventional automated system?
+#### Example — Maze Learning
+
+An illustrative reward system:
+
+| Agent Action | Reward |
+|---|---:|
+| Reach the exit | +20 |
+| Hit a wall | -5 |
+| Take a step | -1 |
+
+The agent repeatedly attempts different actions and updates its strategy according to the feedback received.
+
+#### Example — Adaptive Smart Home
+
+```mermaid
+flowchart LR
+    A["Observe Occupancy and Preferences"]
+    B["Adjust Lighting or Temperature"]
+    C["Receive Resident Feedback"]
+    D["Improve Future Decisions"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> A
+```
+
+#### Example — Assistive Robotics
+
+```mermaid
+flowchart LR
+    A["Caregiver Demonstrates"]
+    B["Robot Practises"]
+    C["Human Feedback and Corrections"]
+    D["Improved Future Action"]
+
+    A --> B
+    B --> C
+    C --> D
+```
+
+#### Important Distinction
+
+A motion-activated light that follows a fixed programmed rule is not automatically a learning-based intelligent system.
+
+Similarly, a device that detects a fall is not necessarily using reinforcement learning.
+
+The learning method must involve appropriate training, feedback or demonstrations before it can be classified as learned behaviour.
+
+#### Key Takeaway
+
+Behaviorist AI supports adaptive applications through interaction, feedback and learning. However, not every automated or sensor-based system qualifies as Behaviorist AI.
 
 ---
 
 ### Chapter 11 — Challenges and Limitations of Behaviorist AI
 
-**Chapter Owner:** Lim Yun May  
-**Status:** `done`
+**Presentation:** 12 slides  
+**Learning Focus:** Safety, Reliability and Responsible Artificial Intelligence
 
-#### Main Topics
+#### Content Outline
 
-- 11.1 Introduction to AI limitations
-- 11.2 Reward hacking
-- 11.3 Unintended behaviour
-- 11.4 Exploration risks
-- 11.5 Generalisation gaps
-- 11.6 Safety in robotics
-- 11.7 Data privacy
-- 11.8 Algorithmic bias
-- 11.9 Responsible deployment
-- 11.10 Testing and explanation
-- 11.11 Continuous monitoring
-- 11.12 Future developments
+- 11.1 Overview of the main challenges
+- 11.2 Reward design and reward hacking
+  - Intended objectives
+  - Unintended strategies
+  - Misleading training rewards
+- 11.3 Exploration and learning costs
+  - Unsafe exploration
+  - Sample efficiency
+  - Computational resources
+  - Training time
+- 11.4 Generalisation and the real-world gap
+  - Training environments
+  - Unseen situations
+  - Sensor noise
+  - Environmental changes
+- 11.5 Safety in robotics and real-world systems
+  - Collisions
+  - Rare events
+  - Human oversight
+  - Safety constraints
+- 11.6 Data bias and unequal outcomes
+  - Imbalanced examples
+  - Biased feedback
+  - Unfair results
+- 11.7 Privacy, monitoring and consent
+  - Personal routines
+  - Sensitive behavioural data
+  - Data protection
+  - Responsible collection
+- 11.8 Limitations of behavioral cloning
+  - Limited demonstrations
+  - Distribution shift
+  - Compounding errors
+- 11.9 Explainability and responsible use
+  - Investigating decisions
+  - Validating performance
+  - Testing unseen scenarios
+  - Human control
+  - Safeguards
+- 11.10 Chapter summary
 
-#### Learning Focus
+#### Learning Objectives
 
-Critically evaluate the technical, practical and ethical challenges of Behaviourist AI and understand the importance of responsible development and deployment.
+Learners should be able to:
 
-#### Suggested Learning Activities
+- Explain reward design problems and unintended behaviour.
+- Describe exploration risks, training costs and generalisation limitations.
+- Identify safety risks in robotics and real-world applications.
+- Explain bias, privacy and imitation-learning limitations.
+- Describe responsible testing, monitoring, human oversight and safeguards.
 
-- Identify potential reward-hacking behaviour in a poorly designed learning environment.
-- Propose safeguards for an AI system operating in a safety-sensitive environment.
+#### Challenges and Risk Considerations
 
-#### Key Question
+| Challenge | Main Concern | Responsible Approach |
+|---|---|---|
+| Reward Hacking | The agent maximises reward without achieving the intended objective | Review reward design and unintended behaviour |
+| Exploration | Experimental actions may be costly or unsafe | Use controlled testing and safety constraints |
+| Generalisation | Learned strategies may fail in unfamiliar environments | Test diverse and previously unseen scenarios |
+| Robotics Safety | Incorrect actions may cause physical harm | Establish safeguards and human intervention |
+| Data Bias | Unrepresentative examples may lead to unequal outcomes | Evaluate training data and performance fairness |
+| Privacy | Behavioural monitoring may expose sensitive information | Limit data collection and protect personal information |
+| Behavioral Cloning | Unfamiliar situations may cause compounding errors | Evaluate recovery behaviour and demonstration coverage |
+| Explainability | Learned decisions may be difficult to understand | Track, investigate and validate system behaviour |
 
-> How can intelligent learning systems be developed and deployed without compromising safety, fairness or reliability?
+#### Example — Reward Hacking
+
+An agent is trained to complete a maze.
+
+However, if it can repeatedly collect points without reaching the exit, it may learn to maximise its score while failing to achieve the intended objective.
+
+This demonstrates why a high training reward does not necessarily indicate successful real-world performance.
+
+#### Example — Generalisation Gap
+
+| Training Environment | Real-World Environment |
+|---|---|
+| Clean simulation | Sensor noise |
+| Predictable obstacles | Unseen objects |
+| Limited situations | Unexpected human behaviour |
+| Controlled conditions | Changing environmental conditions |
+
+#### Responsible AI Framework
+
+```mermaid
+flowchart TD
+    A[Design Learning System]
+    A --> B[Explain Decisions]
+    B --> C[Validate Performance]
+    C --> D[Test Unseen Scenarios]
+    D --> E[Implement Safety Constraints]
+    E --> F[Maintain Human Oversight]
+    F --> G[Monitor and Improve]
+    G --> C
+```
+
+#### Key Takeaway
+
+Successful performance during training does not guarantee safe, reliable or fair behaviour in real-world environments.
+
+Responsible AI development requires appropriate reward design, realistic testing, privacy protection, continuous evaluation and meaningful human oversight.
 
 ---
 
-## 8. Module Development Status
+## 8. Presentation Coverage Summary
 
-The following status labels are used to monitor chapter development throughout the project.
+| Chapter | Presentation Topic | Slides | Main Learning Focus |
+|---|---|---:|---|
+| 01 | Introduction to Computer Hardware for AI | 13 | Hardware foundations and AI performance |
+| 02 | Digital Logic and Computer Organisation | 13 | Digital data, logic circuits and computation |
+| 03 | CPU, GPU and ASIC Architectures | 13 | Processing architectures and parallelism |
+| 04 | AI Accelerators | 12 | Specialised AI computation |
+| 05 | Neural Network Architectures | 13 | ANN, CNN, Transformers and hardware |
+| 06 | Memory Hierarchy, Network-on-Chip and Low-Power Design | 13 | Memory, data movement and efficiency |
+| 07 | Introduction to Behaviorist AI | 7 | Intelligent agents and observable behaviour |
+| 08 | Fundamentals of Reinforcement Learning | 7 | States, actions, rewards and policies |
+| 09 | Reinforcement Learning Algorithms | 11 | Learning strategies and algorithms |
+| 10 | Applications of Behaviorist AI | 11 | Practical intelligent systems |
+| 11 | Challenges and Limitations of Behaviorist AI | 12 | Safety, reliability and responsible AI |
+| **Total** | **11 Presentations** | **125** | **Integrated Module Coverage** |
+
+---
+
+## 9. Development Status and Task Distribution
+
+### Status Labels
+
+`outline only` | `drafted` | `checked` | `needs revision` | `done`
 
 | Status | Description |
 |---|---|
-| `outline only` | Initial chapter structure has been prepared. |
-| `drafted` | Chapter content has been developed but requires review. |
-| `checked` | Chapter content has undergone verification. |
-| `needs revision` | Corrections or improvements are required. |
-| `done` | Chapter development has been completed. |
+| `outline only` | Initial content structure has been prepared |
+| `drafted` | Initial learning content has been developed |
+| `checked` | Content has undergone review |
+| `needs revision` | Corrections or alignment are required |
+| `done` | Chapter development has been completed |
 
-### Chapter Content and Task Distribution
+### Chapter Responsibility
 
-| Chapter | Topic | Owner | Status | Main Development Focus |
-|---|---|---|---|---|
-| **01** | AI Hardware Foundations | Singam | `done` | AI hardware requirements, architectural limitations and performance metrics. |
-| **02** | Digital Logic and Computer Organisation | Sharon | `done` | Digital circuits, instructions and hardware-level computations. |
-| **03** | CPU, GPU and ASIC Architectures | Lim Qi Shean | `done` | Processor architecture comparisons and workload suitability. |
-| **04** | AI Accelerators | Singam | `done` | Specialised accelerators, computational performance and energy efficiency. |
-| **05** | Memory and Low-Power Hardware | Ramon | `done` | Memory bottlenecks, data movement, quantisation and efficient hardware. |
-| **06** | Networks, Internet and Cybersecurity | Ramon | `done` | Networking technologies, edge-to-cloud communication and information security. |
-| **07** | Introduction to Behaviorist AI | Sharon | `done` | Behaviourism, intelligent agents and environmental interactions. |
-| **08** | Fundamentals of Reinforcement Learning | Lim Qi Shean | `done` | States, actions, rewards, policies and MDPs. |
-| **09** | Reinforcement Learning Algorithms | Lim Qi Shean | `done` | Q-Learning, DQN, policy gradients and behavioural cloning. |
-| **10** | Applications of Behaviorist AI | Lim Yun May | `done` | Real-world learning systems and adaptive behaviour. |
-| **11** | Challenges and Limitations of Behaviorist AI | Lim Yun May | `done` | Technical limitations, safety, ethics and responsible deployment. |
+| Chapter | Topic | Owner | Presentation Status |
+|---|---|---|---|
+| 1 | Introduction to Computer Hardware for AI | Singam | `done` |
+| 2 | Digital Logic and Computer Organisation | Sharon | `done` |
+| 3 | CPU, GPU and ASIC Architectures | Lim Qi Shean | `done` |
+| 4 | AI Accelerators | Singam | `done` |
+| 5 | Neural Network Architectures | To be confirmed | `needs revision` |
+| 6 | Memory Hierarchy, Network-on-Chip and Low-Power Design | Ramon — confirm reassignment | `needs revision` |
+| 7 | Introduction to Behaviorist AI | Sharon | `done` |
+| 8 | Fundamentals of Reinforcement Learning | Lim Qi Shean | `done` |
+| 9 | Reinforcement Learning Algorithms | Lim Qi Shean | `done` |
+| 10 | Applications of Behaviorist AI | Lim Yun May | `done` |
+| 11 | Challenges and Limitations of Behaviorist AI | Lim Yun May | `done` |
 
-### Chapter Completion Summary
-
-| Learning Area | Completed Chapters | Total Chapters | Progress |
-|---|---:|---:|---|
-| Computer Hardware | 5 | 5 | 100% |
-| Network | 1 | 1 | 100% |
-| Behaviourist AI | 5 | 5 | 100% |
-| **Overall** | **11** | **11** | **100%** |
-
-**Overall chapter development progress:**
-
-`████████████████████` **100%**
-
-All 11 chapters have reached the `done` development status.
+> [!NOTE]
+> All 11 PowerPoint presentations are available. Chapters 5 and 6 require confirmation against the original module outline because their presentation topics differ from the previously documented chapter sequence.
 
 ---
 
-## 9. Chapter Responsibility Summary
+## 10. Learning Outcome and Assessment Alignment
 
-| Chapter Owner | Assigned Chapters | Total |
-|---|---|---:|
-| Singam | Chapters 1 and 4 | 2 |
-| Sharon | Chapters 2 and 7 | 2 |
-| Lim Qi Shean | Chapters 3, 8 and 9 | 3 |
-| Ramon | Chapters 5 and 6 | 2 |
-| Lim Yun May | Chapters 10 and 11 | 2 |
-| **Total** | **Chapters 1–11** | **11** |
-
-```mermaid
-pie showData
-    title Chapter Ownership Distribution
-    "Singam" : 2
-    "Sharon" : 2
-    "Lim Qi Shean" : 3
-    "Ramon" : 2
-    "Lim Yun May" : 2
-```
-
-Chapter ownership represents primary responsibility for developing the assigned technical content.
-
-Other contributions, including visual design, presentation preparation, video production, quality assurance and repository management, form part of the broader collaborative responsibilities of Team SINGAM PROMAX.
-
----
-
-## 10. Learning Outcome and Assessment Mapping
-
-The chapter structure is aligned with the intended learning outcomes to ensure that each learning area contributes towards the overall module objectives.
-
-| Chapter | Learning Outcome | Suggested Assessment Approach |
+| Chapter | Expected Competency | Recommended Assessment |
 |---|---|---|
-| 1 | Understand AI hardware foundations. | Conceptual questions and hardware metric comparisons. |
-| 2 | Explain digital computational mechanisms. | Logic gate exercises and circuit interpretation. |
-| 3 | Compare processor architectures. | Hardware comparison and scenario-based questions. |
-| 4 | Evaluate AI accelerators. | Accelerator selection and performance comparisons. |
-| 5 | Understand memory and energy efficiency. | Memory hierarchy and hardware efficiency questions. |
-| 6 | Explain networking and cybersecurity. | Network diagrams and communication scenarios. |
-| 7 | Understand intelligent agents. | Agent-environment identification exercises. |
-| 8 | Explain reinforcement learning fundamentals. | Reward design and decision-making exercises. |
-| 9 | Compare different learning algorithms. | Algorithm comparisons and problem-solving questions. |
-| 10 | Evaluate practical AI applications. | Application-based case studies. |
-| 11 | Critically evaluate AI limitations. | Ethical discussions and risk evaluation scenarios. |
-
-Assessment materials are provided separately through the project's Test Bank.
+| 1 | Hardware literacy | Explain training, inference and hardware performance metrics |
+| 2 | Digital computational understanding | Binary calculations, logic gates and MAC exercises |
+| 3 | Processor architecture evaluation | Compare CPUs, GPUs and ASICs for different workloads |
+| 4 | Accelerator evaluation | Explain MAC units, systolic arrays and accelerator selection |
+| 5 | Neural network understanding | Compare ANN, CNN and Transformer architectures |
+| 6 | Hardware resource efficiency | Explain memory hierarchy, tiling, TinyML and quantisation |
+| 7 | Intelligent agent understanding | Identify agent, environment, observations and actions |
+| 8 | Reinforcement learning fundamentals | Identify states, actions, rewards and policies |
+| 9 | Algorithm comparison | Compare Q-Learning, DQN, policy gradients and behavioral cloning |
+| 10 | Practical application | Identify and evaluate examples of learned behaviour |
+| 11 | Critical evaluation | Analyse reward hacking, safety, bias and privacy scenarios |
 
 ---
 
-## 11. Content Coordination and Quality Considerations
+## 11. Key Terminology
 
-To maintain consistency across the module, the following relationships should be considered during final content review.
+| Term | Meaning |
+|---|---|
+| CPU | Central Processing Unit |
+| GPU | Graphics Processing Unit |
+| ASIC | Application-Specific Integrated Circuit |
+| ALU | Arithmetic Logic Unit |
+| ISA | Instruction Set Architecture |
+| MAC | Multiply-Accumulate |
+| SIMD | Single Instruction, Multiple Data |
+| SIMT | Single Instruction, Multiple Threads |
+| TOPS | Tera Operations Per Second |
+| TOPS/W | Tera Operations Per Second per Watt |
+| NPU | Neural Processing Unit |
+| TPU | Tensor Processing Unit |
+| FPGA | Field-Programmable Gate Array |
+| ANN | Artificial Neural Network |
+| CNN | Convolutional Neural Network |
+| SRAM | Static Random-Access Memory |
+| DRAM | Dynamic Random-Access Memory |
+| NoC | Network-on-Chip |
+| TinyML | Tiny Machine Learning |
+| RL | Reinforcement Learning |
+| MDP | Markov Decision Process |
+| DQN | Deep Q-Network |
 
-| Related Chapters | Shared Concepts | Coordination Requirement |
+---
+
+## 12. Content Coordination and Review Notes
+
+To maintain consistency across the module, related chapters should complement rather than unnecessarily repeat one another.
+
+| Related Chapters | Shared Concepts | Recommended Coordination |
 |---|---|---|
-| Chapters 1 and 3 | Hardware performance and processor architectures | Chapter 1 introduces the concepts; Chapter 3 provides architectural detail. |
-| Chapters 3 and 4 | Specialised processors and AI acceleration | Avoid repeating processor comparisons unnecessarily. |
-| Chapters 4 and 5 | Energy efficiency and data movement | Chapter 4 focuses on computation; Chapter 5 focuses on memory and power efficiency. |
-| Chapters 5 and 6 | Embedded systems and edge computing | Connect hardware limitations with networking requirements. |
-| Chapters 7 and 8 | Intelligent agents and environmental interaction | Chapter 7 establishes the concept; Chapter 8 introduces reward-based learning. |
-| Chapters 8 and 9 | Reinforcement learning | Chapter 8 explains fundamental concepts; Chapter 9 focuses on algorithms. |
-| Chapters 10 and 11 | Real-world AI systems | Chapter 10 examines applications; Chapter 11 evaluates risks and limitations. |
+| 1 and 2 | Binary information and processor operation | Chapter 1 introduces concepts; Chapter 2 explains computational mechanisms |
+| 2 and 4 | Multiply-accumulate operations | Chapter 2 explains the arithmetic; Chapter 4 explains specialised hardware implementation |
+| 3 and 4 | Processor architectures and accelerators | Chapter 3 compares processor categories; Chapter 4 focuses on AI-specific acceleration |
+| 4 and 5 | Matrix computations and neural networks | Connect specialised hardware with the operations required by neural network models |
+| 4 and 6 | Data reuse and energy efficiency | Chapter 4 introduces reuse within accelerators; Chapter 6 develops memory optimisation |
+| 5 and 6 | Neural networks and memory requirements | Explain how model architecture influences memory use and data movement |
+| 7 and 8 | Intelligent agents | Chapter 7 introduces agent interaction; Chapter 8 introduces reward-based learning |
+| 8 and 9 | Reinforcement learning | Chapter 8 establishes the concepts; Chapter 9 explains learning algorithms |
+| 9 and 11 | Exploration and behavioral cloning | Chapter 9 explains the techniques; Chapter 11 examines their limitations |
+| 10 and 11 | Real-world intelligent systems | Chapter 10 focuses on applications; Chapter 11 evaluates safety and responsibility |
 
-### Final Review Priorities
+### Final Alignment Requirements
 
-- Maintain consistent terminology across chapters.
-- Ensure technical definitions are accurate.
-- Avoid unnecessary duplication of learning content.
-- Verify that diagrams support the relevant explanations.
-- Align the Study Guide and video tutorials with the Shared Markdown.
-- Ensure Test Bank questions correspond to the learning objectives.
-- Review relevant references and citations.
-- Document AI-assisted contributions according to assignment requirements.
-
-Detailed peer review records are available in the [Review Log](./Review%20Log.md).
-
----
-
-## 12. Module Scope and Boundaries
-
-### Included within the Module
-
-- AI hardware foundations
-- Digital logic and computer organisation
-- Processor architectures
-- Specialised AI accelerators
-- Memory and energy-efficient hardware
-- Computer networking
-- Internet communication
-- Cybersecurity fundamentals
-- Intelligent agents
-- Reinforcement learning
-- Behavioural cloning
-- Real-world Behaviourist AI applications
-- AI safety, ethics and limitations
-
-### Beyond the Current Scope
-
-The module provides foundational and intermediate understanding rather than comprehensive professional training in every technical discipline.
-
-Topics intended for further independent study include:
-
-- Advanced semiconductor fabrication
-- Professional integrated circuit design
-- Advanced network administration
-- Large-scale cybersecurity infrastructure
-- Advanced mathematical derivations of reinforcement learning
-- Production-level autonomous system deployment
+- Verify Chapter 5 against the intended module structure.
+- Verify Chapter 6 against the intended module structure.
+- Confirm whether Networks, Internet and Cybersecurity Fundamentals requires a separate presentation.
+- Confirm chapter ownership where topics have changed.
+- Ensure Shared Markdown content corresponds to the presentation materials.
+- Align the Study Guide with the final chapter sequence.
+- Verify that video tutorials correspond to their respective chapters.
+- Ensure Test Bank questions assess the intended learning outcomes.
+- Maintain consistent technical terminology throughout the repository.
 
 ---
 
-## 13. Expected Module Completion Competencies
+## 13. Supporting Learning Materials
 
-After completing the module, learners should be capable of connecting the three major areas of intelligent computing.
-
-| Competency | Expected Understanding |
+| Resource | Purpose |
 |---|---|
-| Computational Literacy | Understand how hardware executes computational operations. |
-| Architectural Evaluation | Compare processors and specialised AI accelerators. |
-| Resource Efficiency | Recognise the importance of memory, data movement and power consumption. |
-| Network Literacy | Understand communication between interconnected computing devices. |
-| Security Awareness | Recognise essential cybersecurity and information protection mechanisms. |
-| Intelligent Decision-Making | Explain how agents develop behaviour through learning. |
-| Algorithmic Understanding | Compare different learning strategies and algorithms. |
-| Practical Application | Identify appropriate real-world uses of Behaviourist AI. |
-| Critical Evaluation | Evaluate AI limitations, safety concerns and ethical responsibilities. |
+| Shared Markdown | Detailed theoretical explanations and technical references |
+| PowerPoint Presentations | Structured visual learning materials |
+| Study Guide | Independent learning and revision |
+| Video Tutorials | Supplementary audiovisual explanations |
+| Test Bank | Knowledge assessment and practice |
+| Live Mini Lecture | Creative and engaging technical communication |
+| Review Log | Peer review and content improvement |
+| Project Plan | Development planning and task coordination |
+
+### Repository Navigation
+
+- [Main Repository](./README.md)
+- [Study Guide](./Study%20Guide.md)
+- [Video Tutorials](./LOGS/VIDEO%20TUTORIALS.md)
+- [Project Plan](./Project%20Plan.md)
+- [Review Log](./Review%20Log.md)
+- [Project Checklist](./To-do-list.md)
+- [Project and AI-use Logs](./LOGS/)
 
 ---
 
-## 14. Supporting Materials
+## 14. Overall Module Summary
 
-The following repository resources complement this module outline:
+The module establishes a progressive understanding of modern intelligent computing systems.
 
-| Resource | Access |
-|---|---|
-| Main Repository | [README.md](./README.md) |
-| Study Guide | [Study Guide.md](./Study%20Guide.md) |
-| Video Tutorials | [VIDEO TUTORIALS.md](./LOGS/VIDEO%20TUTORIALS.md) |
-| Project Plan | [Project Plan.md](./Project%20Plan.md) |
-| Development Checklist | [To-do-list.md](./To-do-list.md) |
-| Peer Review Records | [Review Log.md](./Review%20Log.md) |
-| Project and AI-use Logs | [LOGS](./LOGS/) |
+Chapters 1 and 2 explain the fundamental mechanisms through which computers represent information and execute operations.
 
----
+Chapters 3 and 4 explore how processor architectures and specialised accelerators support demanding computational workloads.
 
-## 15. Closing Statement
+Chapters 5 and 6 connect neural network architectures with memory organisation, efficient data movement and low-power computing.
 
-The Hardware, Network and Behaviourist AI module is designed to establish an integrated understanding of the technologies that support modern intelligent systems.
+Chapters 7 and 8 introduce intelligent agents and reinforcement learning fundamentals.
 
-Through its 11 chapters, learners progress from the fundamental mechanisms of digital computation towards specialised hardware, secure communication, intelligent agents and responsible artificial intelligence applications.
+Chapter 9 examines algorithms that enable agents to improve their decision-making strategies.
 
-The combination of technical explanations, visual learning resources, video tutorials and assessments encourages independent learning, practical understanding and critical evaluation.
+Chapters 10 and 11 demonstrate practical applications while critically evaluating the limitations, safety requirements and ethical considerations associated with intelligent systems.
 
-The completed module reflects the collaborative contributions of Team SINGAM PROMAX and its commitment to delivering structured, accessible and meaningful educational resources.
+Together, these chapters provide an integrated learning experience that connects computational foundations, AI architectures, intelligent behaviour and responsible technological development.
 
 ---
 
@@ -819,11 +1352,11 @@ The completed module reflects the collaborative contributions of Team SINGAM PRO
 
 ### SINGAM PROMAX
 
-**Hardware · Network · Behaviourist AI**
+**Understand the Hardware. Explore the Architecture. Develop the Intelligence.**
 
-*Understand the hardware. Connect the systems. Explore the intelligence.*
+*11 Chapters · 125 Presentation Slides · One Integrated Learning Experience*
 
-**Stage 3 — Final Submission | 2026**
+**Stage 3 — 2026**
 
 [Return to Main Repository](./README.md)
 
