@@ -2329,22 +2329,6 @@ A successful intelligent system should not merely perform well during training. 
 
 ---
 
-## 🎮 Complete Your Learning Journey
-
-<div align="center">
-
-### SINGAM PROMAX Official Learning Resources
-
-[![Chapter Quest](https://img.shields.io/badge/PLAY-CHAPTER_QUEST-purple?style=for-the-badge)](https://chapter-quest-ai-seven-tk.tklim-sift.chatgpt.site)
-
-[![Study Guide](https://img.shields.io/badge/READ-STUDY_GUIDE-blue?style=for-the-badge)](https://docs.google.com/document/d/1C5ou_L9l0qITpX_DHsPkkj8aQyF72Gkc2rhF9gX0qHg/edit?usp=sharing)
-
-[![Test Bank](https://img.shields.io/badge/PRACTISE-TEST_BANK-green?style=for-the-badge)](https://docs.google.com/document/d/1-rYXKFMB0VTB_mdQYEwPfmufYdDzOL0KmmUuXeQToRc/edit?tab=t.0#heading=h.6kzx105xtbhk)
-
-[![Repository](https://img.shields.io/badge/VISIT-MAIN_REPOSITORY-black?style=for-the-badge&logo=github)](https://github.com/thirishanth07/SINGAM-PROMAX---HARDWARE-NETWORK-AND-BEHAVIOURIST-AI--Stage-1)
-
-</div>
-
 ---
 
 <div align="center">
