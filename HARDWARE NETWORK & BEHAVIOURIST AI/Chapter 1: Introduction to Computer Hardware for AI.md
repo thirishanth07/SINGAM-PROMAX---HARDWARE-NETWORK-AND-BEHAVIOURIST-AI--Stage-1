@@ -4,6 +4,10 @@
 
 ## **Physical Foundations of Intelligent Computing**
 
+![Chapter](https://img.shields.io/badge/Chapter-1-blue?style=for-the-badge)
+![Topic](https://img.shields.io/badge/Topic-AI_Hardware-purple?style=for-the-badge)
+![Level](https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge)
+
 **Understand how hardware makes artificial intelligence possible.**
 
 </div>
